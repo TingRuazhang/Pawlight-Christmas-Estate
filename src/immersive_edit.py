@@ -77,11 +77,18 @@ def run_video(which: str, rows, work: Path):
             chain += f",tpad=stop_mode=clone:stop_duration={row['hold']:.3f}"
         filters.append(chain + f"[{label}]")
         labels.append(f"[{label}]")
-    filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[vout]")
+    # Finish at 30 fps with a closed GOP. The 60 Hz render is useful for
+    # grading and motion, but a 30 Hz delivery is much more reliable on
+    # mobile and web decoders at high-detail shot changes.
+    filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[v60]")
+    filters.append("[v60]fps=30[vout]")
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source),
            "-filter_complex", ";".join(filters), "-map", "[vout]",
-           "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "15.7",
-           "-pix_fmt", "yuv420p", "-r", "60", "-movflags", "+faststart", str(work)]
+           "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+           "-profile:v", "high", "-level", "4.0",
+           "-x264-params", "open-gop=0:keyint=60:min-keyint=60:scenecut=0:bframes=2",
+           "-maxrate", "12M", "-bufsize", "24M",
+           "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart", str(work)]
     sp.run(cmd, check=True)
 
 
