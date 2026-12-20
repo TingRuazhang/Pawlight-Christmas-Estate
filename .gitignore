@@ -1,0 +1,21 @@
+# Generated files and local media
+dist/
+raw/
+render/
+assets/
+audio/
+.tmp_cinematic_sequence/
+*.mp4
+*.webm
+*.m4a
+*.wav
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pyc
+__pycache__/
+*.log
+*.bak

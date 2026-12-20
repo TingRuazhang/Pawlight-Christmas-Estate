@@ -1,0 +1,52 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+base=Path(__file__).resolve().parents[2]
+out=base/'tests/winter'
+def snap(pg, name):
+    from PIL import Image
+    path=out/(name+'.png')
+    pg.screenshot(path=str(path),timeout=9000)
+    with Image.open(path) as im: im.resize((960,540)).save(out/(name+'_sm.jpg'),quality=94)
+def run():
+    with sync_playwright() as pp:
+        b=pp.chromium.launch(channel="chrome",headless=True,args=["--autoplay-policy=no-user-gesture-required","--disable-background-timer-throttling","--disable-renderer-backgrounding"])
+        pg=b.new_page(viewport={"width":1920,"height":1080})
+        pg.set_default_timeout(12000)
+        pg.on("console",lambda e: print(e.type, e.text[:180]) if e.type in ['error','warning'] else None)
+        pg.on("pageerror",lambda e:print('ERROR',str(e)))
+        pg.goto((base/'web/index.html').as_uri())
+        pg.wait_for_timeout(800)
+        snap(pg,'front')
+        pg.click('#enter')
+        pg.wait_for_timeout(1200)
+        print(pg.evaluate('[document.getElementById("cinematicVideo").currentTime,frameElement,document.getElementById("frame").className]'))
+        snap(pg,'push')
+        pg.click('#skipCine')
+        pg.wait_for_selector('#hall.on')
+        pg.wait_for_timeout(900)
+        snap(pg,'hall')
+        pg.click('#boxHotspot_0')
+        pg.wait_for_timeout(2450)
+        print(pg.evaluate('document.getElementById("giftMovie").currentTime'))
+        snap(pg,'teddy')
+        pg.click('#back')
+        pg.wait_for_timeout(570)
+        snap(pg,'seated')
+        pg.click('#boxHotspot_4')
+        pg.click('#openLetterFromGift')
+        pg.wait_for_timeout(830)
+        snap(pg,'note')
+        print(pg.evaluate('["letterLeft","letterRight"].map(k=>{let e=document.getElementById(k);return [e.scrollHeight,e.clientHeight,e.children.length]})'))
+        pg.locator('#letterBack:visible,#letterclose:visible').first.click()
+        pg.wait_for_timeout(580)
+        pg.click('#restart')
+        pg.wait_for_timeout(500)
+        pg.click('#enter')
+        pg.click('#skipCine')
+        pg.wait_for_timeout(880)
+        assert pg.locator('#boxHotspot_0').is_visible()
+        assert not pg.locator('#placedHotspot_0').is_visible()
+        print('Restart ok')
+        b.close()
+if __name__=="__main__":run()

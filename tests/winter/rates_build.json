@@ -1,0 +1,34 @@
+{
+  "arrival": {
+    "callback_fps": 129.91,
+    "median_ms": 7.8,
+    "p95_ms": 8.2,
+    "worst_ms": 8.7,
+    "callbacks": 839,
+    "video_frames": 835,
+    "dropped": 0,
+    "time": 14,
+    "source": "arrival.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "hall": {
+    "callback_fps": 130.26,
+    "median_ms": 7.7,
+    "p95_ms": 8.2,
+    "worst_ms": 8.6,
+    "callbacks": 270,
+    "video_frames": 271,
+    "dropped": 0,
+    "time": 1.8628,
+    "source": "hearth.mp4",
+    "size": [
+      300,
+      300
+    ]
+  },
+  "browser": "159.0.8154.60",
+  "errors": []
+}

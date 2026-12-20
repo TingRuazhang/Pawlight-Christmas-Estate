@@ -1,0 +1,410 @@
+{
+  "lockets": {
+    "pine 8 on 4": {
+      "count": 16,
+      "first": 0,
+      "last": 179,
+      "pic": 2742,
+      "border": 4448,
+      "intrusion": 0.85247,
+      "zmin": -0.42974,
+      "zmax": 0.42972
+    },
+    "pine 6 on 5": {
+      "count": 16,
+      "first": 0,
+      "last": 179,
+      "pic": 3,
+      "border": 111,
+      "intrusion": 0.12004,
+      "zmin": -0.42973,
+      "zmax": -0.30271
+    },
+    "pine 8 on 5": {
+      "count": 16,
+      "first": 0,
+      "last": 179,
+      "pic": 2725,
+      "border": 4274,
+      "intrusion": 0.85249,
+      "zmin": -0.42973,
+      "zmax": 0.42974
+    }
+  },
+  "fable": {
+    "pine 2 on 0": {
+      "count": 13,
+      "first": 0,
+      "last": 144,
+      "pic": 19,
+      "border": 309,
+      "intrusion": 0.17136,
+      "zmin": -0.33721,
+      "zmax": -0.15889
+    },
+    "pine 8 on 0": {
+      "count": 17,
+      "first": 0,
+      "last": 192,
+      "pic": 4856,
+      "border": 7295,
+      "intrusion": 0.66749,
+      "zmin": -0.33725,
+      "zmax": 0.33724
+    },
+    "pine 0 on 4": {
+      "count": 4,
+      "first": 0,
+      "last": 36,
+      "pic": 0,
+      "border": 1,
+      "intrusion": 0.08263,
+      "zmin": -0.34291,
+      "zmax": -0.34012
+    },
+    "pine 8 on 4": {
+      "count": 21,
+      "first": 0,
+      "last": 232,
+      "pic": 761,
+      "border": 1428,
+      "intrusion": 0.32494,
+      "zmin": -0.42974,
+      "zmax": -0.09781
+    },
+    "pine 6 on 5": {
+      "count": 21,
+      "first": 0,
+      "last": 232,
+      "pic": 45,
+      "border": 645,
+      "intrusion": 0.18384,
+      "zmin": -0.42975,
+      "zmax": -0.23891
+    },
+    "pine 8 on 5": {
+      "count": 21,
+      "first": 0,
+      "last": 232,
+      "pic": 1499,
+      "border": 2417,
+      "intrusion": 0.37847,
+      "zmin": -0.42975,
+      "zmax": -0.04428
+    },
+    "pine 7 on 6": {
+      "count": 21,
+      "first": 0,
+      "last": 232,
+      "pic": 11,
+      "border": 205,
+      "intrusion": 0.17451,
+      "zmin": -0.42974,
+      "zmax": -0.24824
+    },
+    "pine 8 on 6": {
+      "count": 21,
+      "first": 0,
+      "last": 232,
+      "pic": 3255,
+      "border": 5738,
+      "intrusion": 0.8525,
+      "zmin": -0.42974,
+      "zmax": 0.42975
+    },
+    "pine 8 on 1": {
+      "count": 18,
+      "first": 36,
+      "last": 232,
+      "pic": 3926,
+      "border": 6419,
+      "intrusion": 0.66749,
+      "zmin": -0.33725,
+      "zmax": 0.33724
+    },
+    "pine 8 on 2": {
+      "count": 9,
+      "first": 60,
+      "last": 156,
+      "pic": 0,
+      "border": 315,
+      "intrusion": 0.66748,
+      "zmin": 0.25815,
+      "zmax": 0.33723
+    },
+    "pine 3 on 1": {
+      "count": 15,
+      "first": 72,
+      "last": 232,
+      "pic": 1,
+      "border": 136,
+      "intrusion": 0.18902,
+      "zmin": -0.33723,
+      "zmax": -0.14123
+    },
+    "pine 8 on 3": {
+      "count": 9,
+      "first": 72,
+      "last": 168,
+      "pic": 0,
+      "border": 103,
+      "intrusion": 0.66739,
+      "zmin": 0.27439,
+      "zmax": 0.33714
+    },
+    "pine 8 on 7": {
+      "count": 5,
+      "first": 96,
+      "last": 144,
+      "pic": 0,
+      "border": 56,
+      "intrusion": 0.73249,
+      "zmin": 0.35188,
+      "zmax": 0.36974
+    },
+    "pine 6 on 4": {
+      "count": 9,
+      "first": 144,
+      "last": 232,
+      "pic": 0,
+      "border": 2,
+      "intrusion": 0.00024,
+      "zmin": -0.42867,
+      "zmax": -0.42251
+    }
+  },
+  "ribbon": {
+    "pine 3 on 1": {
+      "count": 13,
+      "first": 0,
+      "last": 144,
+      "pic": 51,
+      "border": 1191,
+      "intrusion": 0.18795,
+      "zmin": -0.33725,
+      "zmax": -0.1423
+    },
+    "pine 8 on 1": {
+      "count": 16,
+      "first": 0,
+      "last": 180,
+      "pic": 1247,
+      "border": 2614,
+      "intrusion": 0.27558,
+      "zmin": -0.33725,
+      "zmax": -0.05467
+    },
+    "pine 8 on 3": {
+      "count": 13,
+      "first": 0,
+      "last": 144,
+      "pic": 3429,
+      "border": 5715,
+      "intrusion": 0.6675,
+      "zmin": -0.33722,
+      "zmax": 0.33725
+    },
+    "pine 7 on 6": {
+      "count": 18,
+      "first": 0,
+      "last": 204,
+      "pic": 53,
+      "border": 633,
+      "intrusion": 0.19985,
+      "zmin": -0.42974,
+      "zmax": -0.2229
+    },
+    "pine 8 on 6": {
+      "count": 18,
+      "first": 0,
+      "last": 204,
+      "pic": 1886,
+      "border": 3091,
+      "intrusion": 0.41424,
+      "zmin": -0.42974,
+      "zmax": -0.00851
+    },
+    "pine 8 on 7": {
+      "count": 18,
+      "first": 0,
+      "last": 204,
+      "pic": 4082,
+      "border": 6804,
+      "intrusion": 0.7325,
+      "zmin": -0.36975,
+      "zmax": 0.36975
+    },
+    "pine 8 on 0": {
+      "count": 17,
+      "first": 12,
+      "last": 204,
+      "pic": 955,
+      "border": 1794,
+      "intrusion": 0.26305,
+      "zmin": -0.33722,
+      "zmax": -0.0672
+    },
+    "pine 2 on 0": {
+      "count": 13,
+      "first": 60,
+      "last": 204,
+      "pic": 65,
+      "border": 808,
+      "intrusion": 0.19335,
+      "zmin": -0.33725,
+      "zmax": -0.1369
+    },
+    "pine 8 on 2": {
+      "count": 13,
+      "first": 60,
+      "last": 204,
+      "pic": 3641,
+      "border": 6169,
+      "intrusion": 0.66749,
+      "zmin": -0.33725,
+      "zmax": 0.33724
+    }
+  },
+  "home": {
+    "pine 2 on 0": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 24,
+      "border": 396,
+      "intrusion": 0.17783,
+      "zmin": -0.33725,
+      "zmax": -0.15242
+    },
+    "pine 8 on 0": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 7003,
+      "border": 11208,
+      "intrusion": 0.6675,
+      "zmin": -0.33725,
+      "zmax": 0.33725
+    },
+    "pine 3 on 1": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 1,
+      "border": 337,
+      "intrusion": 0.1891,
+      "zmin": -0.33724,
+      "zmax": -0.14115
+    },
+    "pine 8 on 1": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 6173,
+      "border": 10335,
+      "intrusion": 0.6675,
+      "zmin": -0.33724,
+      "zmax": 0.33725
+    },
+    "pine 8 on 2": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 6623,
+      "border": 11567,
+      "intrusion": 0.6675,
+      "zmin": -0.33724,
+      "zmax": 0.33725
+    },
+    "pine 8 on 3": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 4856,
+      "border": 7713,
+      "intrusion": 0.6675,
+      "zmin": -0.33725,
+      "zmax": 0.33725
+    },
+    "pine 6 on 4": {
+      "count": 5,
+      "first": 0,
+      "last": 48,
+      "pic": 0,
+      "border": 3,
+      "intrusion": 0.01361,
+      "zmin": -0.42498,
+      "zmax": -0.40914
+    },
+    "pine 8 on 4": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 5892,
+      "border": 9273,
+      "intrusion": 0.85249,
+      "zmin": -0.42975,
+      "zmax": 0.42974
+    },
+    "pine 6 on 5": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 6,
+      "border": 240,
+      "intrusion": 0.15913,
+      "zmin": -0.42972,
+      "zmax": -0.26362
+    },
+    "pine 8 on 5": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 6526,
+      "border": 10322,
+      "intrusion": 0.8525,
+      "zmin": -0.42975,
+      "zmax": 0.42975
+    },
+    "pine 7 on 6": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 21,
+      "border": 266,
+      "intrusion": 0.17765,
+      "zmin": -0.42975,
+      "zmax": -0.2451
+    },
+    "pine 8 on 6": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 4083,
+      "border": 7560,
+      "intrusion": 0.85249,
+      "zmin": -0.42975,
+      "zmax": 0.42974
+    },
+    "pine 8 on 7": {
+      "count": 21,
+      "first": 0,
+      "last": 229,
+      "pic": 4875,
+      "border": 8616,
+      "intrusion": 0.7325,
+      "zmin": -0.36974,
+      "zmax": 0.36975
+    },
+    "pine 0 on 4": {
+      "count": 2,
+      "first": 204,
+      "last": 216,
+      "pic": 0,
+      "border": 1,
+      "intrusion": 0.06744,
+      "zmin": -0.3568,
+      "zmax": -0.35531
+    }
+  }
+}

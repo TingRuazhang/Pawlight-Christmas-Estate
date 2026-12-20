@@ -1,0 +1,154 @@
+{
+  "arrival": {
+    "callback_fps": 165.0,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 6.3,
+    "callbacks": 839,
+    "video_frames": 835,
+    "dropped": 0,
+    "time": 14,
+    "source": "arrival.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "hall": {
+    "callback_fps": 163.66,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 42.5,
+    "callbacks": 269,
+    "video_frames": 270,
+    "dropped": 1,
+    "time": 1.8129,
+    "source": "hearth.mp4",
+    "size": [
+      300,
+      300
+    ]
+  },
+  "bear": {
+    "callback_fps": 151.38,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 163.6,
+    "callbacks": 197,
+    "video_frames": 210,
+    "dropped": 13,
+    "time": 3.4941,
+    "source": "gift0.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "roll0": {
+    "callback_fps": 165.01,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 6.3,
+    "callbacks": 81,
+    "video_frames": 84,
+    "dropped": 0,
+    "time": 1.3287,
+    "source": "roll0.mp4",
+    "size": [
+      940,
+      632
+    ]
+  },
+  "roll1": {
+    "callback_fps": 164.99,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 6.3,
+    "callbacks": 73,
+    "video_frames": 76,
+    "dropped": 0,
+    "time": 1.1979,
+    "source": "roll1.mp4",
+    "size": [
+      918,
+      1010
+    ]
+  },
+  "train": {
+    "callback_fps": 164.66,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 18.3,
+    "callbacks": 705,
+    "video_frames": 708,
+    "dropped": 1,
+    "time": 11.7291,
+    "source": "station.mp4",
+    "size": [
+      1920,
+      476
+    ]
+  },
+  "lake": {
+    "callback_fps": 165.0,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 6.3,
+    "callbacks": 324,
+    "video_frames": 325,
+    "dropped": 0,
+    "time": 5.8721,
+    "source": "lake.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "fair": {
+    "callback_fps": 162.07,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 121.3,
+    "callbacks": 383,
+    "video_frames": 391,
+    "dropped": 7,
+    "time": 6.5728,
+    "source": "fair.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "clock": {
+    "callback_fps": 163.82,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 36.4,
+    "callbacks": 555,
+    "video_frames": 558,
+    "dropped": 3,
+    "time": 9.3572,
+    "source": "chimes.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "midnight": {
+    "callback_fps": 161.36,
+    "median_ms": 6.1,
+    "p95_ms": 6.2,
+    "worst_ms": 42.6,
+    "callbacks": 768,
+    "video_frames": 776,
+    "dropped": 2,
+    "time": 0.8556,
+    "source": "fireworks.mp4",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "browser": "159.0.8154.108",
+  "errors": []
+}

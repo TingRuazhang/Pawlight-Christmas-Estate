@@ -1,0 +1,28 @@
+{
+  "entry": {
+    "hanger 0 on 0": {
+      "count": 2,
+      "first": 284,
+      "last": 285,
+      "pic": 0,
+      "border": 4,
+      "intrusion": 0.6671,
+      "zmin": 0.32983,
+      "zmax": 0.33685
+    },
+    "hanger 3 on 3": {
+      "count": 1,
+      "first": 349,
+      "last": 349,
+      "pic": 0,
+      "border": 2,
+      "intrusion": 0.6656,
+      "zmin": 0.32275,
+      "zmax": 0.33535
+    }
+  },
+  "lockets": {},
+  "fable": {},
+  "ribbon": {},
+  "home": {}
+}

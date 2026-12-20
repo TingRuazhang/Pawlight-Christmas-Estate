@@ -1,0 +1,726 @@
+{
+  "audio/star.m4a": {
+    "size": 2957074,
+    "sha256": "de672eb78c8bc88b60b51b33f8e1bfd5377b3a45a7c9786d8b37fc601a12e0e5"
+  },
+  "pictures/user_01.png": {
+    "size": 3403879,
+    "sha256": "6f5429f6bf0ce545073f527cb078dd0693f87c93a54eb4c151ec5bb001b25aa5"
+  },
+  "pictures/user_02.png": {
+    "size": 2555915,
+    "sha256": "b9e5aa339acf5df6a84da0eaf41f04f611da7db8565eac0ab8450871fa7ed25c"
+  },
+  "pictures/user_03.png": {
+    "size": 2751866,
+    "sha256": "780af31b776d7aed36649cae29a7d20bed69fb85e471c9b08eeaf4a8d7e19a86"
+  },
+  "pictures/user_04.png": {
+    "size": 2968964,
+    "sha256": "85317133b2619ecb54b556c54747eda88916e8ebf1327d4173f4739815888256"
+  },
+  "pictures/user_05.png": {
+    "size": 2383960,
+    "sha256": "4f3e13746a59391a0349df1bda5557966e677b923cb1ef3c569e209883f7695c"
+  },
+  "pictures/user_06.png": {
+    "size": 2953693,
+    "sha256": "a043deebd04a3fb0b93b9597b792adba980ca88cac7e23d64822f8d2b984a97a"
+  },
+  "pictures/user_07.png": {
+    "size": 2762746,
+    "sha256": "76cf0fa5a225d699e72c65a8598145c61d7704b3e161f5a40ea033087e6fdd7d"
+  },
+  "pictures/user_08.png": {
+    "size": 2694417,
+    "sha256": "842345c73a6c77b40fb9f9c7ddc16635daaee7b0c741da56d08c843b6fa1b447"
+  },
+  "scenes/fireworks3d_loop_0000.png": {
+    "size": 3365677,
+    "sha256": "4a93495715a3af5cfeed2419eae914475493c4ebd1a0d59c0110537816723647"
+  },
+  "scenes/gift0_0000.png": {
+    "size": 2807617,
+    "sha256": "44b485512555a6f1dd2d1706a875eaf0cce59b1bcd356f236225a31691c1ee47"
+  },
+  "scenes/gift0_0058.png": {
+    "size": 2961148,
+    "sha256": "a1ad68cb32ebbd7400b83de6a5929e614aad2594356f714033ee2830a5d309e7"
+  },
+  "scenes/gift1_0000.png": {
+    "size": 2807937,
+    "sha256": "3b2b9ee968deb824d38695ca395c87a362c4fb4b85ef139eca7ce26563c3b179"
+  },
+  "scenes/gift1_0058.png": {
+    "size": 2768424,
+    "sha256": "8aaad25fc609897ca9159758d299a2bb81fac447e4457290c210ec3e7d753b6b"
+  },
+  "scenes/gift2_0000.png": {
+    "size": 2807961,
+    "sha256": "c9d8a6203b0a39fbc0d972b4994b5dde972c733a6be96fa8c28da2975bfdb0b0"
+  },
+  "scenes/gift2_0058.png": {
+    "size": 2768042,
+    "sha256": "d08fcb360a829cdb6f0a32391922e7c3929c6599a4c30ff6a58b206ddc8b0ef5"
+  },
+  "scenes/gift3_0000.png": {
+    "size": 2811378,
+    "sha256": "9f47b4af1e8779c84fe5696759807d3a519869dd9bf0f8a4199526b4fcb31ec7"
+  },
+  "scenes/gift3_0078.png": {
+    "size": 2881951,
+    "sha256": "501c2dd7b2bad59299434e139fefecd07555454fb300d83c4fabc1246bb1c1be"
+  },
+  "scenes/gift4_0000.png": {
+    "size": 2808106,
+    "sha256": "2855f8407ad239b8950992b2615c6c6a1dbbcff4ef8fde4530976dcd2ac73d84"
+  },
+  "scenes/gift4_0093.png": {
+    "size": 2707597,
+    "sha256": "562bda1e2f3c14c763c488b07cfcc73fccedae8553e67923df1557ffe40594a6"
+  },
+  "scenes/hall_all_placed_0335.png": {
+    "size": 3233745,
+    "sha256": "4335d511ed73daba30b189d7ae597718d34cefaa66b1ad504b1443476818ae68"
+  },
+  "scenes/hall_empty_boxes_0335.png": {
+    "size": 3196712,
+    "sha256": "4194c231b8fd145168288d9386a65b689a94b11cf828cef627447bf6c78eef39"
+  },
+  "scenes/outside_0000.png": {
+    "size": 3372054,
+    "sha256": "771a345d1c02b4ff66707a6c35df5c821a3ef029085650f01ad4a85d25c2b10a"
+  },
+  "scenes/photos8_0335.png": {
+    "size": 3206451,
+    "sha256": "5d98d972cc4e57ea3948adbad87e9de53a75f2cee2a718c8ed632956c6b0d911"
+  },
+  "winter/album.css": {
+    "size": 6186,
+    "sha256": "98d72a76be528d58de71428fcfa0b62410b7d8ede5dabdc440598aafea2a4b17"
+  },
+  "winter/album.js": {
+    "size": 9464,
+    "sha256": "ad88f618a789ef320e393f578bad4db722ad9efaeeab6ff8fafa070300368fbd"
+  },
+  "winter/arrival.mp4": {
+    "size": 67206200,
+    "sha256": "ca1369da5b69a7c11a7fc8b2f87a7564ae354431212f0b4f0ce4dd21ef855994"
+  },
+  "winter/arrival.webm": {
+    "size": 89407234,
+    "sha256": "012da1ba6fa725743122aa4a4efdb1ea7ba00b054b063f21116f6dd3fe0afe75"
+  },
+  "winter/art/bells.webp": {
+    "size": 149780,
+    "sha256": "12294a33f8e3a9e610017cc02af7474291e5c82531f1ff2e4fa2f22f6965c813"
+  },
+  "winter/art/estate.woff2": {
+    "size": 370156,
+    "sha256": "535ae470b315d7816eb41a6049e5512156c443e9a3226af088b9c07601a4be01"
+  },
+  "winter/art/gala.webp": {
+    "size": 195760,
+    "sha256": "85bdcc7179c5a779f1d36a2756abb26d897c16feed86d4e5225219b78d644a94"
+  },
+  "winter/art/ginger0.webp": {
+    "size": 35932,
+    "sha256": "036820f6deb7427c4f7231e5e24bc3fe3c29db0ba4b4910ccaabbbbcf31f61fc"
+  },
+  "winter/art/ginger1.webp": {
+    "size": 35162,
+    "sha256": "abf23fc573d344c28ca5d2789e74e0e766280b482713d3c952caead0c0601b31"
+  },
+  "winter/art/ginger2.webp": {
+    "size": 35332,
+    "sha256": "e890af43db12f708b1cef05532b20fcca4ce7e6259a2fe45e1fbe058ee3e3593"
+  },
+  "winter/art/grain.svg": {
+    "size": 350,
+    "sha256": "5d9de496a7eda211c749ea4a01736dd3e904af36ad106f748c64bf46e35bacd5"
+  },
+  "winter/art/kitchen.webp": {
+    "size": 151842,
+    "sha256": "c00b13ec95c70ee31340023e47372df1a4da1371938b4e4a5b894c7899356050"
+  },
+  "winter/art/lake.webp": {
+    "size": 161944,
+    "sha256": "96ae17f793de7f85c76aa4668271d3ec9236c0e3570f6c880a0f9e42c74cdc5d"
+  },
+  "winter/art/letter2027.png": {
+    "size": 8497481,
+    "sha256": "d4ce1d3e05c16d237a832467fa889ed187053bd73cae286ca2ac87f5dd83c7d1"
+  },
+  "winter/art/mini0.webp": {
+    "size": 27742,
+    "sha256": "6b4ea048b863fa146cba0204374918d6e932ed1bcf405c7c6d3c41cd84ad005f"
+  },
+  "winter/art/mini1.webp": {
+    "size": 27270,
+    "sha256": "ae2376021e3737ee338ee4000ca7bcbd3634e4bb6fec201b9ec740e07d589334"
+  },
+  "winter/art/mini2.webp": {
+    "size": 26792,
+    "sha256": "b767874a8c03eca0dace22b3e34739bfc17a6ec2d3b582d9543b58a237a78f29"
+  },
+  "winter/art/OFL.txt": {
+    "size": 4360,
+    "sha256": "3b6217ec96acf106438a0917f4ee8dd3cae3c6adef25ac8f2705e844d7bf7abe"
+  },
+  "winter/art/panorama.svg": {
+    "size": 494193,
+    "sha256": "b61bb509057cceb0acc0b74e534db9e95149815f2dfb7c4f3d4aa312c60cfb1b"
+  },
+  "winter/art/print0.webp": {
+    "size": 12552,
+    "sha256": "c620730f06ccb7f2243536845aeabd3532f60d1eaf48040853cf12569c367062"
+  },
+  "winter/art/print1.webp": {
+    "size": 10786,
+    "sha256": "1575d764fed5de116b72fed468bc7a88a4df9adf6af2c4ee83dcce1a08dc3487"
+  },
+  "winter/art/print2.webp": {
+    "size": 8088,
+    "sha256": "ac66fda3e9d50f23ef762a790974663050b67836b9b46ce8edcf31a6c8418cf8"
+  },
+  "winter/art/print3.webp": {
+    "size": 10678,
+    "sha256": "0ec9a9bc2638f686fde448a7ae7dd6982d5d21613fdb2a50886de486042e3082"
+  },
+  "winter/art/print4.webp": {
+    "size": 17588,
+    "sha256": "421c2ee120839187d01de68f17822fc21c36dd03e8450a1988c57cd7a2023197"
+  },
+  "winter/art/print5.webp": {
+    "size": 25134,
+    "sha256": "662e1319096e444bd2810de92ffe6202bac09b042dd8390762f1a22529518edf"
+  },
+  "winter/art/print6.webp": {
+    "size": 23042,
+    "sha256": "1eceb8ed5a52015ac1b91bda829b0e8a5f603c4e90c535d52fa989cf6857ed5b"
+  },
+  "winter/art/print7.webp": {
+    "size": 15676,
+    "sha256": "be4f91188c723ab2f3940b51b32c721a882a4efee05455ebed51a3527212ca62"
+  },
+  "winter/art/seal.svg": {
+    "size": 10675,
+    "sha256": "0a8e22e1c83a0203e8a5d406e283383b5e2a3fecf08afd804d5b7425219103dd"
+  },
+  "winter/art/spray.svg": {
+    "size": 92172,
+    "sha256": "5059ecd2e7ee8df9cf42f1881d103821d202431b25a41a939e1eac3bdace0edb"
+  },
+  "winter/art/station.webp": {
+    "size": 172762,
+    "sha256": "1d17ef42894eb8a795dbc1d69078157ecf62a79d4bf73cfafde5de18fc1bf94a"
+  },
+  "winter/art/yard.webp": {
+    "size": 161206,
+    "sha256": "53fe4675aa5af5c3832697c29004e45ebc927541a9065684c9555d57f98d67be"
+  },
+  "winter/atelier.js": {
+    "size": 8924,
+    "sha256": "3636030f382fe23de87d7667ec15e89695c6ce366a0f7b20a576ef875e5c0d6b"
+  },
+  "winter/belfry/00.webp": {
+    "size": 83842,
+    "sha256": "2d1c9bbf1cb475ce04ca7424f214426da128c5320f0e595a82d6a54945a0dddc"
+  },
+  "winter/belfry/01.webp": {
+    "size": 83094,
+    "sha256": "0cd6c39df4ef2efd3662b005dfcac0dbcd3fa8729ac4a6e61b6a96860a11c41e"
+  },
+  "winter/belfry/02.webp": {
+    "size": 82476,
+    "sha256": "f4d10f64b9f5e3c97a26ef9f2ccba610b82df3f4fe6a0d8a162428892bb1aa22"
+  },
+  "winter/belfry/03.webp": {
+    "size": 81862,
+    "sha256": "a2fb2e11575394f602e65840bdce3d44206dd0214e5ecb431707d1010012df86"
+  },
+  "winter/belfry/04.webp": {
+    "size": 79184,
+    "sha256": "47d555256066064cc096e8391be89a4ae4489c38540f43bf11d2f53623d35c98"
+  },
+  "winter/belfry/05.webp": {
+    "size": 78514,
+    "sha256": "c357cddc3312bf95d23648f3d51e3da4a4b5670768b0e54a7cfcef39f37bac81"
+  },
+  "winter/belfry/06.webp": {
+    "size": 79876,
+    "sha256": "071034d1f39b5e402cf2d4166ba8c61ce6675c3428a5c42c389309c8cbb09c9d"
+  },
+  "winter/belfry/07.webp": {
+    "size": 81336,
+    "sha256": "12bf2b63dbc7fef3967ddf75c07f583d78715cd74009060e255cc2727f6a123d"
+  },
+  "winter/belfry/08.webp": {
+    "size": 81086,
+    "sha256": "61648ddf1e1c0722fe459a0d2f975ba44a32333c754ec9c91ccf70404309e168"
+  },
+  "winter/belfry/09.webp": {
+    "size": 80736,
+    "sha256": "f3cbed3dc5e049ecc4339411917353b9956507a7be2609cc14b964665d039450"
+  },
+  "winter/belfry/10.webp": {
+    "size": 81330,
+    "sha256": "8125ee93a90ee3a3e6458ddeb9cb83e1f0c94ec88ed58462034fb267fa86df11"
+  },
+  "winter/belfry/11.webp": {
+    "size": 77692,
+    "sha256": "1f9421195dba31b703c9a312ab28144e696b7c3ff385cc7abb564e24dc9f3537"
+  },
+  "winter/belfry/12.webp": {
+    "size": 78190,
+    "sha256": "69b1c45c73bf3c8c71343c7b1808bd25b910cceaa010c8347672a8da38fc6dee"
+  },
+  "winter/belfry/13.webp": {
+    "size": 78644,
+    "sha256": "810ff714849f05f72c1b45ece5c2a8d969e694ee0c0ffd331aad99eeab716f30"
+  },
+  "winter/belfry/14.webp": {
+    "size": 81740,
+    "sha256": "ff2dabe9a0fcc23518f43400ad10726e96a8f161cd26b773c4a30dab4f5bd7b7"
+  },
+  "winter/belfry/15.webp": {
+    "size": 79626,
+    "sha256": "b33330929e85b051b00122806a3905eb483b26c0d373549bb1c1c01ab950ba94"
+  },
+  "winter/belfry/16.webp": {
+    "size": 82804,
+    "sha256": "dbf34f9b6d8804d8abe7d86f7b2b1fa317c0b60bf2d61e945e0d7cc9e240aced"
+  },
+  "winter/belfry/17.webp": {
+    "size": 83480,
+    "sha256": "b11950cd7e423561b2bdcc315531ee8a2b510046b2ab3964f734304d5face58f"
+  },
+  "winter/belfry/18.webp": {
+    "size": 81490,
+    "sha256": "cc4b21da929c4e8cb6498d772fb4089dbec5867007d0b040aa1e7dd000bc1dfe"
+  },
+  "winter/belfry.png": {
+    "size": 3131897,
+    "sha256": "3dc0b5a17ad25e82062ca6c8f67b1c26d1908636399707bd18c4579557ba4e8b"
+  },
+  "winter/bells_full.png": {
+    "size": 3258269,
+    "sha256": "cab9dd551fcbc270a73ed6fe173f7e4d4ebc6db3656347ab5739c7bcead9b06e"
+  },
+  "winter/binding-stock.js": {
+    "size": 5446456,
+    "sha256": "944ca6ab883316c95c3e0056307e1dd02c63ac016134dc881c958a11801a3975"
+  },
+  "winter/book-reader.js": {
+    "size": 18981,
+    "sha256": "eaa076339692e79a07ff961c5f74df269ae8747d39a02d16430b9cf32dec95fe"
+  },
+  "winter/bookbinding.js": {
+    "size": 7431,
+    "sha256": "30246775575ccb61a8c96b4dd561e8b839f4d641f656850cb2fb939d4d552358"
+  },
+  "winter/captions.js": {
+    "size": 642,
+    "sha256": "a9845180bc7b3d0676e7c2c7bafa274bc5e2170d2b77dbecb70afa9b84507b1e"
+  },
+  "winter/carillon.css": {
+    "size": 7869,
+    "sha256": "10a8e167dabe302293c0ffca388dfcba57c683e52bdce6ece193942ce62d30e0"
+  },
+  "winter/carillon.js": {
+    "size": 14311,
+    "sha256": "ec7aaa845bc81448a01dbe17741560711b0573864ee0498b960f02a1fa4741bb"
+  },
+  "winter/chimes.js": {
+    "size": 1059,
+    "sha256": "c9e1100d208dcfe55c2cf41845b382ab713ee1427337000dc7e3ca70e1055952"
+  },
+  "winter/chimes.mp4": {
+    "size": 39696239,
+    "sha256": "e5df7bb6f086a692b4568ce2c6e98ecff927ec8bd8549478321b50c795c67822"
+  },
+  "winter/chimes.webm": {
+    "size": 52601726,
+    "sha256": "f696710481bfcb48a3f8c63f2009884b92c37faa43df4506ee31f7b24e1ca095"
+  },
+  "winter/clear.png": {
+    "size": 3011000,
+    "sha256": "41e9bb0baedf6a8648ccf73d5e4eb20eb95561a44ae9336e852f7d24fe30144d"
+  },
+  "winter/clock-stock.js": {
+    "size": 27500,
+    "sha256": "b270ca89961be6ed4686d593f6b96b7880b9b135fa9fcc28cc68ca437d4faa44"
+  },
+  "winter/compat.js": {
+    "size": 178,
+    "sha256": "748125984c39546211914276112b312f82d6d16cefbb40cfa857cdd1fa42b0ff"
+  },
+  "winter/constellations.js": {
+    "size": 4561,
+    "sha256": "5e5818f7814a2f7c3e2d7b9a014d75ca5cae0d5e40d97040ae9a637bc775d353"
+  },
+  "winter/fair.mp4": {
+    "size": 16927226,
+    "sha256": "1808eb54e7ce125c05523951f27d75f85c697c2384a0a559f3cb0034ddbdb979"
+  },
+  "winter/fair.webm": {
+    "size": 24339401,
+    "sha256": "20f7b992f99b89a43c8e4c72ac84eab4d8adf0fbcab1fb47b31956df70d8b0a1"
+  },
+  "winter/finale.js": {
+    "size": 8329,
+    "sha256": "588134f3f468573bb020ace45b38c1a9ef1509c89d5f2c5a9d321e89ce42386a"
+  },
+  "winter/fireworks.mp4": {
+    "size": 12771101,
+    "sha256": "4e1ffdd44c58b8a4dff43fa6d3f46ca3dc7afd7e35860b0963f6c6a7d4b7d522"
+  },
+  "winter/fireworks.webm": {
+    "size": 18788532,
+    "sha256": "14115156058614d25950af5ad4be87890534e15f9068a04fb3e9e25e0bd1802f"
+  },
+  "winter/flight.mp4": {
+    "size": 52234661,
+    "sha256": "e883fb7e902a623bc5301ad534a0b8c273d7314c1051ac6a85c2b8b68bb30bf1"
+  },
+  "winter/flight.webm": {
+    "size": 78479414,
+    "sha256": "d39ea739ea9dcd07da4d867c3e6e5567d516e931e14da3208fe029c207886399"
+  },
+  "winter/gala_fair.png": {
+    "size": 3568829,
+    "sha256": "45baa2ed9f521f912ede25b5c84b5ebf2457705c751ef35190bb7f679d45cbfa"
+  },
+  "winter/gift0.mp4": {
+    "size": 12508734,
+    "sha256": "6f3a91a8f892d2ad13ef4034cfd460679aa480870973a1406210cd32f55af98c"
+  },
+  "winter/gift0.webm": {
+    "size": 11970209,
+    "sha256": "4cbe03cd7f00ab8e378cf2c93c8019638e16104148de005f255ff9d194748f40"
+  },
+  "winter/gift1.mp4": {
+    "size": 10524006,
+    "sha256": "e8a2bd96dbe2396e3f5ff1e72d9dde7a4ddb1299db2e202cdc1d2c7f4239a966"
+  },
+  "winter/gift1.webm": {
+    "size": 9813721,
+    "sha256": "27a69d3a14d4f0243dbbdf02309a7082c3937e4976d4e2211e13abc817d4bd9a"
+  },
+  "winter/gift2.mp4": {
+    "size": 10749940,
+    "sha256": "4a8fbc75ff0af8c1c131a87a2ac2deed2a5a5a98c41cddd3d0e47a886c2a6416"
+  },
+  "winter/gift2.webm": {
+    "size": 10172864,
+    "sha256": "50cf3990d9ab140ee759f9438242ad14887194376eda0e27a29a3fd03bec29f8"
+  },
+  "winter/gift3.mp4": {
+    "size": 13672048,
+    "sha256": "e56470679bb772f3d89b89725191d8c4a6fa29be33cfbe77e95114c91b74040b"
+  },
+  "winter/gift3.webm": {
+    "size": 14034459,
+    "sha256": "b99e19ebe6f1f59e2691da12a57f77e4f4243684b3db9f46209711840fcd6599"
+  },
+  "winter/gift4.mp4": {
+    "size": 11578619,
+    "sha256": "bdd8b9cafed42efae7f50f2d14c5b2d3ab921dda43e7db04ed79c7811459c68a"
+  },
+  "winter/gift4.webm": {
+    "size": 10435871,
+    "sha256": "e83de1482772c527cb520181efc3213b590af03a08fcc30906096a12ec736946"
+  },
+  "winter/greeting.js": {
+    "size": 8308,
+    "sha256": "f1d53c8b94db18075fbaa0bfb9965a0febe229069ce2d625adb12a5d4f87b60e"
+  },
+  "winter/hangers.js": {
+    "size": 35428,
+    "sha256": "d45c1b6f10c8fb3e88060fff060cb388bd7b696151f261070ed3b2c94bf0b81d"
+  },
+  "winter/hearth.mp4": {
+    "size": 381659,
+    "sha256": "c84ef833685e4ce68d537cd9f14ad23eeeb2cafad75598cd3e0d9ee5d9d2e3b0"
+  },
+  "winter/hearth.webm": {
+    "size": 497436,
+    "sha256": "943e62841dd346402b3eae39c74ac1733aaed36d20666cde64d25ab622a894fb"
+  },
+  "winter/keepsake-data.js": {
+    "size": 893924,
+    "sha256": "63a993c4576b210c92b642c80673b5c9f063d396c4f5f5090ba0afb8265bb49d"
+  },
+  "winter/keepsake.css": {
+    "size": 3952,
+    "sha256": "ddeeb8e3a58ec06e92c822d156d9de86308cbaa88e7b75e5b8b5fe3add010598"
+  },
+  "winter/keepsake.js": {
+    "size": 16398,
+    "sha256": "81b5b4dbf78d9d07e32cffbe086f5aa95010ec00f1c15b3b6246ee62ee0ddfdc"
+  },
+  "winter/kitchen0.png": {
+    "size": 3074375,
+    "sha256": "450f0c3a7c5c6fb7e7b980b0cc64d6f410a3aa05a56721f39693d0a47b0e3471"
+  },
+  "winter/kitchen1.png": {
+    "size": 3104852,
+    "sha256": "0f297c5bcc8fd9817218017aaff33f70f10ffc7a9733b581e346a43dd588ad6b"
+  },
+  "winter/kitchen2.png": {
+    "size": 3200563,
+    "sha256": "904ac3376555ba7cab284f8b5b3d1571fd967fcb854a7cef2cf35e56039db940"
+  },
+  "winter/kitchen3.png": {
+    "size": 3173895,
+    "sha256": "4b3f0ca7c0c3f1ab58bc3e4e8cdbdd5fd2465dfd4bd86a3cf01046fe773821ce"
+  },
+  "winter/kitchen4.png": {
+    "size": 3189804,
+    "sha256": "8cf2971f9f54e82d63cbec0a947c8078face46cb95a88b9497b721ce86280f1b"
+  },
+  "winter/kitchen5.png": {
+    "size": 3207891,
+    "sha256": "c447370446a55bc9147442d92f59d4a9de64d67e0770c2f7b0b339fd4773fb40"
+  },
+  "winter/kitchen6.png": {
+    "size": 3183926,
+    "sha256": "77e0b08aa6c460885e8e8fc37ca24b4a562f5884a4bf634941bb83907b0fe499"
+  },
+  "winter/kitchen7.png": {
+    "size": 3200092,
+    "sha256": "a9984a93db2c202416b3ba7a60d086bdbf2679035675afca021b106eee702951"
+  },
+  "winter/lake.mp4": {
+    "size": 9328392,
+    "sha256": "1b0bb699cf3714acc9759a4c6bf76d868407a4d39a8dc4de96cc3b46103ac9c3"
+  },
+  "winter/lake.webm": {
+    "size": 10703184,
+    "sha256": "afcc9e98c664c0ed1492be2d1a9411389a8b1cd3b3a3ff0019b9627c7e8c52a3"
+  },
+  "winter/leaves.js": {
+    "size": 7787,
+    "sha256": "239848b26a8c6febbdc096095864a78bdfd092d1274b6607f66f249e19087920"
+  },
+  "winter/letterfile.js": {
+    "size": 11329998,
+    "sha256": "fd15cad59c5b9b7d7513e54e1f3fa3a766682a6d4e1244d50a643682d0782b74"
+  },
+  "winter/media.js": {
+    "size": 182,
+    "sha256": "619142feb27a1f749a237d0c52a961bdaa19d5c0f803508a6ce0358ba181023c"
+  },
+  "winter/memories.css": {
+    "size": 6981,
+    "sha256": "2ac64fa3bbbee4c0a06148691dbbb4db72450998a2d1ad5484452d312b9626f2"
+  },
+  "winter/memories.js": {
+    "size": 13681,
+    "sha256": "717bea7bbc2f3b7adede639c03d5fad078c333bf0e1c1920e48554a9f39f883e"
+  },
+  "winter/mirrormere.png": {
+    "size": 3303951,
+    "sha256": "a2f0dee14d8fd808091711a6463eaa77b6a517aae91284d2acca5463ec3dbe38"
+  },
+  "winter/palace-stock.js": {
+    "size": 7124301,
+    "sha256": "8ab61be8a9891bed674ece2d056f65e7a6327ca82deea73be70546fa56d3ad33"
+  },
+  "winter/palace.css": {
+    "size": 2592,
+    "sha256": "e35bc25545ac24ff1555ba9fe706219a79a01cc843ba1d7d41791221a32e8c19"
+  },
+  "winter/palace.js": {
+    "size": 12394,
+    "sha256": "2f6acac28f399e9160293e038d976058aef93e405a535fbe6da0c135cce7fdc6"
+  },
+  "winter/palace.png": {
+    "size": 3366319,
+    "sha256": "ef853161c51c8e6256421baa959c433071a1fe39b5e207e0e371dddbb0a3fc66"
+  },
+  "winter/palace_dusk.png": {
+    "size": 3202497,
+    "sha256": "de2c4f34804aaea1dc23030e3566bbf56aab1a9c446bad359bfb864d76fb8805"
+  },
+  "winter/paper.css": {
+    "size": 10752,
+    "sha256": "6f096834b4bc7ebb238d66e5b1a53ca4405f23d3561473f5ddcab24a24ac9f9f"
+  },
+  "winter/pavilion.mp4": {
+    "size": 11445450,
+    "sha256": "7e3e1220e60a758d1e208dadae9490cb10c6cc0e3486847542af296bd35336e5"
+  },
+  "winter/pavilion.webm": {
+    "size": 12665277,
+    "sha256": "7eb4afe8e280ba29c85507f331ed453994c881ddd122bfa904682f81e550b262"
+  },
+  "winter/play.js": {
+    "size": 17090,
+    "sha256": "e6d9a7850350f220da70fab21532b27d80dbc3f77ed002f7c1f15b8f05ab3e92"
+  },
+  "winter/post.js": {
+    "size": 14856,
+    "sha256": "95e4ca4bdbbe0813451254051d98c7558f5eea8dc1a7bdbb17ce935207c9a703"
+  },
+  "winter/poststock.js": {
+    "size": 6728131,
+    "sha256": "bbf7d14aed7d7ac86c02d3e3d6a8beb2742ace1c7cdcb92eb620a979a424237b"
+  },
+  "winter/projection.js": {
+    "size": 1006,
+    "sha256": "1bd52a1fec481c54b982d8121655ae99d4dfdd329c76915013e101b139c57f24"
+  },
+  "winter/rail.js": {
+    "size": 12009,
+    "sha256": "73eb7601fb45f2c896bb2240bbd83c4c94d05d323c8d42a778df2f3efe572717"
+  },
+  "winter/rail_station.png": {
+    "size": 3344277,
+    "sha256": "124d3446a4c1e52871d16126554219fd262bfb957c67cf33adc7b0e981d70937"
+  },
+  "winter/roll0.mp4": {
+    "size": 412329,
+    "sha256": "a11f5d551a7c1bafe92ef383603e7ccc19b2d6450d4ae677efefdafd635ee3b5"
+  },
+  "winter/roll0.webm": {
+    "size": 274306,
+    "sha256": "aca5632abe80ca0b364d409f876196f33826ebb01cf1d55f557ab4b72ca26277"
+  },
+  "winter/roll1.mp4": {
+    "size": 492608,
+    "sha256": "f3e637fd669fce860d0e377ae47a541da9e1894caa735f60e50c42fad91c789e"
+  },
+  "winter/roll1.webm": {
+    "size": 313705,
+    "sha256": "9f75c54307d512768945cbd18d3f0edb1b1498281a9df6337de65671c1223850"
+  },
+  "winter/room-press.js": {
+    "size": 2861614,
+    "sha256": "3eaef0a31d5587c13a6f4724e95e9bf7880cd6896b2987a6af6440c93e22d314"
+  },
+  "winter/rooms.css": {
+    "size": 22407,
+    "sha256": "f08b0c3d1b949077fe27ea3e7a73a2e32d5ac9cc70b6635386c49f4048b587d6"
+  },
+  "winter/rooms.js": {
+    "size": 15573,
+    "sha256": "e8e493f7a7a54509b8bda6f59fa245631b89d59a2c471808c8d0658f1362023b"
+  },
+  "winter/skate.mp4": {
+    "size": 31181761,
+    "sha256": "2530e59c544fa375bb33387da4b81466e8fe8a3dd9ba0228979829f329116481"
+  },
+  "winter/skate.webm": {
+    "size": 48384917,
+    "sha256": "36ee97912868e46518ea22759c2642c0d10e8d53b6ff77c1d888e63251d7a852"
+  },
+  "winter/sparks.js": {
+    "size": 5087,
+    "sha256": "1d8d075a4bb731451618c904102ebb966a333a17ec4e27cac3bbc45a80eaebb1"
+  },
+  "winter/star.webm": {
+    "size": 4101910,
+    "sha256": "3554f2f1fcfa7b936c0d6e3e6d482a5b169bd70ba7185baba57e32ffa42fb913"
+  },
+  "winter/starscore.js": {
+    "size": 52946,
+    "sha256": "0f44114a96ee5668fb8159f9d07930fdd075c18d460cf50872163ad8224d7fef"
+  },
+  "winter/station.mp4": {
+    "size": 9383400,
+    "sha256": "debc35beb35308174b5c8b2aecdd615845b6fbe0a4f5bd8b3ec37901b8c37dcf"
+  },
+  "winter/station.webm": {
+    "size": 12973634,
+    "sha256": "38d15c411e059fd292d2be2a80b535bb2ebee373b680a9d3c74f80f3ac39f3a9"
+  },
+  "winter/stills/arrival_0.webp": {
+    "size": 420524,
+    "sha256": "c319f4623ad4af6fdf2c3cc2a52c0c9694169a4e7d4404bbd6ef0ddfc4218b00"
+  },
+  "winter/stills/arrival_147.webp": {
+    "size": 422200,
+    "sha256": "9f7d693e24d27971642065ed84e5047cca09ec43d212db885ee7323e1c52e8c5"
+  },
+  "winter/stills/arrival_284.webp": {
+    "size": 304608,
+    "sha256": "a124debd4281bed3ce8cf52eb4f4473c9f053710345aca39d67dc5d5d493a762"
+  },
+  "winter/stills/arrival_379.webp": {
+    "size": 144978,
+    "sha256": "3371e0d1103160ff827e545fcdc2191f221feda34f3980bb6f61d3f81780db0b"
+  },
+  "winter/stills/arrival_479.webp": {
+    "size": 217428,
+    "sha256": "9fcc77b0ba398008a334934b74935ce9c9b6daba6b6637d14a8116bbdd8a7642"
+  },
+  "winter/stills/arrival_551.webp": {
+    "size": 183512,
+    "sha256": "30a45e3097778c3ada11425c7d9c118c0b8746a948022271746cfe05c2a8378c"
+  },
+  "winter/stills/arrival_624.webp": {
+    "size": 267260,
+    "sha256": "2e19f0fc7a4961f23311a1cf7e5852169df9ec581f416d51258accbfc2439069"
+  },
+  "winter/stills/arrival_741.webp": {
+    "size": 337436,
+    "sha256": "a5e2d10352fa42a6af7512f43e3c004103649624a982f910cb38cf40745447ab"
+  },
+  "winter/stills/arrival_839.webp": {
+    "size": 349618,
+    "sha256": "d319c9650849b0dcac26ba5529b32d7168d05cd32a10d4e6844c2c401944805b"
+  },
+  "winter/timepiece.png": {
+    "size": 5234750,
+    "sha256": "3c84e7a4f39002e97ebe21dcd39ab3f583b272b6307279fa6632467ecf09a397"
+  },
+  "winter/weather.js": {
+    "size": 11348,
+    "sha256": "c88e481f333b4d9e593317e2bd77960afc2952b6a98027abefd63d41c022e752"
+  },
+  "winter/wheel.mp4": {
+    "size": 29129752,
+    "sha256": "4b7e8981ee90a830f9c57ad14cd3d17d0ca6286410f0d5426b6c87aad1d9c7df"
+  },
+  "winter/wheel.webm": {
+    "size": 46608014,
+    "sha256": "0f16fc55dd0568614423f97b699bbf01084efab3a9a42a1d4449d940dc3948b2"
+  },
+  "winter/yard0.png": {
+    "size": 3196899,
+    "sha256": "d90e14eb08dadbb75326f06082beb8f39c6a89dfa5ec5a2bc8a160ebb161b988"
+  },
+  "winter/yard1.png": {
+    "size": 3203208,
+    "sha256": "61df0730241ebcfc34bc7ef9c6b15d1847844a4c4ce9f7421ef651e6f6a93a70"
+  },
+  "winter/yard2.png": {
+    "size": 3198013,
+    "sha256": "f4ee483dcfdf0479a044f7957925cf0a69468e54e30a94fcdb12260594815a5f"
+  },
+  "winter/yard3.png": {
+    "size": 3221136,
+    "sha256": "40f217bc00fce226449ba845d41b24467010173d9a3ad89692f61f7e81f8a86c"
+  },
+  "winter/yard4.png": {
+    "size": 3283424,
+    "sha256": "3d840a575ee8b98d43d2b51979fe2908422162c2996ee19c444866ee9f5a5c70"
+  },
+  "winter/yard5.png": {
+    "size": 3280185,
+    "sha256": "7bca40fe842f539c9de734874f64fb2593bdece5aeba0a3e9d137fbfe333869c"
+  },
+  "winter/yard6.png": {
+    "size": 3269243,
+    "sha256": "a5dc1da21c60435600ab57b9d7b320b5f7fd058d6b4ee108a545eec3e34e9641"
+  },
+  "打开圣诞庄园.html": {
+    "size": 146210,
+    "sha256": "6973357b582be16b9730e2c4b2060e309616ca6602f4caa59577aedf58b54b92"
+  },
+  "离线版说明.txt": {
+    "size": 4225,
+    "sha256": "1decf080101bf53ab5d5143085b164b93962847b68fac2f5ff1371b2277ed1e6"
+  }
+}
