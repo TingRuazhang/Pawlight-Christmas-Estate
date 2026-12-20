@@ -145,7 +145,9 @@ def letterfont(style,size):
 def lettering(txt,style):
     # A printable line of type. No premultiplied edge around the light ink.
     ss=3
-    pt={'line':39,'salute':51,'sign':47}[style]*ss
+    # The original captions were difficult to read on phones. Increase the
+    # raster size while keeping the same placement and visual treatment.
+    pt={'line':45,'salute':59,'sign':54}[style]*ss
     kern={'line':3,'salute':4,'sign':3}[style]*ss
     face=letterfont(style,pt)
     widths=[face.getlength(ch) for ch in txt]

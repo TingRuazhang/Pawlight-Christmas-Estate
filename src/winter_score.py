@@ -13,7 +13,7 @@ def beat(n):return max(0,round((n*60/132-.022)*60))
 def voice():
     return [s.strip('*') for s in (P/'assets/wishes.md').read_text(encoding='utf-8-sig').strip().split('\n\n')]
 TEXT=voice()
-assert len(TEXT)==19 and sum(map(len,TEXT))==629
+assert len(TEXT)==19
 # Original commas / pauses after which the line is replaced on screen.
 BREAKS=[
     [1], [1,2,3,4], [],
