@@ -1,0 +1,72 @@
+/* 只在入厅后出现的交互层 */
+#frame { container-type:size }
+#frame:is(.modal-open,.letter-open,.wish-open,.room-open) #top {visibility:hidden}
+#overlayLayer button {background:none;box-shadow:none;padding:0;backdrop-filter:none;border:0;display:block}
+#overlayLayer button:hover,#overlayLayer button:active {transform: none}
+#overlayLayer button.box-hotspot,#overlayLayer button.box-hotspot:is(:hover,:active) {transform:translate(-50%,-50%)}
+#overlayLayer button.box-hotspot:is(:hover,:focus-visible) {background:radial-gradient(ellipse, #ffe29716,transparent 71%);box-shadow:0 0 25px #ffcd7a38}
+#overlayLayer #placedHotspot_0:is(:hover,:focus-visible) {background:none;box-shadow:none}
+#overlayLayer button.frame-hotspot:is(:hover,:focus-visible) {outline:1.5px solid #fff4bf;box-shadow:0 0 18px #ffbe5c59}
+#overlayLayer button:focus-visible .box-tag {opacity:1}
+#frame.hall-mode #coverGlow {display:none}
+#frame .gift-badge {top:3.5%}
+#frame #result .gift-hud {padding:2.4cqw 2cqw 1.7cqw;gap:.45cqw; background:linear-gradient(180deg,transparent 0%,#1f0c0b94 39%,#0d0909ef)}
+#frame #result .gift-hud h2 {font-size:2cqw}
+#frame #result .gift-hud p {font-size:1.04cqw}
+#frame #result .gift-actions {font-size:clamp(10px,1cqw,20px);gap:.65cqw;margin-top:.3cqw}
+#frame #result .gift-actions button {padding:.42em 1.15em}
+#frame:is(.modal-open,.letter-open,.wish-open,.room-open) #hint {opacity:0}
+#frame #giftbar {width:max-content;max-width:96%;bottom:1.35%;gap:.6cqw}
+#frame #giftbar .gift {font-size:clamp(9px,.83cqw,17px);min-width:0;padding:.48em 1.14em;border-radius:4px;box-shadow:0 2px 9px #0e050555;background:linear-gradient(155deg,#6e1d29e8,#470f17e0);border-color:#e4b372a6}
+#frame #giftbar .gift.done {background:linear-gradient(155deg,#1d514bea,#092f2bea)}
+#frame #wishForm:not([hidden]) {display:flex;justify-content:center;align-items:center;gap:.6em;margin:.4em auto .85em}
+#frame #personalWish {width:68%;min-width:0;color:#ffefc3;font:inherit;border:0;border-bottom:1px solid #dcb37388;background:transparent;padding:.38em .6em;outline:none}
+#frame #personalWish::placeholder {color:#ebdcc3be}
+#frame #skyWishText {white-space:normal;overflow-wrap:anywhere;line-height:1.4;text-wrap:balance;font-size:min(1.95cqw,34px)}
+#frame #skyWishDisplay {width:min(55%,910px);font-size:clamp(10px,.92cqw,18px);padding:1cqw 1.8cqw;backdrop-filter:none;background:linear-gradient(120deg,#0d182dec,#2c101dee);border-radius:8px}
+#frame #skyBlessing {font-size:1.04cqw}
+#frame #skyWishDisplay .sky-sub {font-size:.89cqw}
+#frame #skyWishDisplay .wish-btn-row {gap:.6em}
+#frame #skyWishDisplay .wish-tip {font-size:max(.72cqw,9px)}
+#frame #skyWishDisplay button {backdrop-filter:none; padding:.46em 1em}
+#frame #skyWishDisplay.show {pointer-events:auto}
+#frame #wishBackdrop {background:linear-gradient(180deg,#06112a0a,#0e0b1c04 60%,#0c0b1d42)}
+@media(max-width:850px) {
+  #frame #skyWishDisplay {width:73%}
+  #frame #skyWishText {font-size:2.4cqw}
+  #frame #skyWishDisplay .sky-sub,#frame #skyBlessing {font-size:1.6cqw}
+  #frame #giftbar .gift {padding:.45em .78em}
+}
+
+
+#roomPortal{position:absolute;inset:0;z-index:31;display:none;background:#071326;color:#f9e3b2}
+#roomPortal.active{display:block}
+.room-backdrop{position:absolute;inset:0;background:#0d1d39 center/cover no-repeat;opacity:0;transform:scale(1.025);transition:opacity .45s,transform 1.2s}
+.room-backdrop[style]{opacity:1;transform:scale(1)}
+.room-portal:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#07132638 0%,transparent 34%,#060914a8 100%);pointer-events:none}
+.room-top{position:absolute;left:4%;top:5%;z-index:2;text-shadow:0 2px 20px #000;pointer-events:none}
+.room-top small{letter-spacing:.28em;color:#f3cb7d;font-size:clamp(9px,.68vw,13px)}
+.room-top h2{font-family:var(--font-display);font-size:clamp(22px,2.4vw,43px);font-weight:400;margin:.25em 0 .1em;letter-spacing:.12em}
+.room-top p{font-size:clamp(11px,.88vw,16px);color:#fff0d0;letter-spacing:.08em;margin:0}
+.room-close{position:absolute;right:3.2%;top:4.7%;z-index:4;font-size:clamp(10px,.82vw,15px);background:#101a2dcc}
+.room-hotspots{position:absolute;inset:0;z-index:3}
+.room-hotspot{position:absolute;transform:translate(-50%,-50%);min-width:5.5%;height:8%;padding:.4em .8em;border:1px solid #f5d894aa;border-radius:999px;background:#1a1524a8;color:#ffe9bb;font:inherit;font-size:clamp(10px,.78vw,14px);box-shadow:0 5px 24px #0006;opacity:0;transition:opacity .25s,transform .25s;backdrop-filter:blur(4px)}
+.room-hotspot:hover,.room-hotspot:focus-visible{opacity:1;transform:translate(-50%,-50%) scale(1.04);outline:0;background:#8b3c48e8}
+.room-hotspot.wide{min-width:10%}
+.room-caption{position:absolute;left:50%;bottom:11%;z-index:3;transform:translateX(-50%);max-width:62%;padding:.6em 1.2em;border:1px solid #efcd87a8;border-radius:999px;background:#091122b8;text-align:center;font-size:clamp(11px,.86vw,16px);letter-spacing:.06em;pointer-events:none;text-shadow:0 2px 12px #000}
+.room-actions{position:absolute;bottom:4.2%;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:.7em}
+.room-action{font-size:clamp(10px,.84vw,15px);background:linear-gradient(135deg,#9c3547ed,#5f1d2ce8)}
+.room-entry{position:absolute;z-index:11;bottom:13.6%;padding:.38em .7em;border-radius:999px;border:1px solid #f1d38faa;background:#171224bf;color:#ffe8b4;font:inherit;font-size:clamp(9px,.7vw,13px);opacity:.2;transition:opacity .25s,transform .25s}
+#room-yard-entry{left:34%}#room-kitchen-entry{left:61%}#room-bells-entry{left:20%;bottom:39%}
+#frame.hall-mode .room-entry:hover,#frame.hall-mode .room-entry:focus-visible{opacity:1;transform:translateY(-3px);outline:0;background:#793743ee}
+#frame:is(.modal-open,.letter-open,.wish-open,.room-open) .room-entry{display:none}
+#frame.room-open #top,#frame.room-open #hall,#frame.room-open #overlayLayer{opacity:0;pointer-events:none}
+#frame.room-open #snow{opacity:.22}
+
+#roomPortal[hidden]{display:none!important}
+#roomPortal .room-backdrop{background-color:#0b1c34;transition:opacity .32s,transform 1.2s,filter .32s}
+#roomPortal .room-backdrop:not(.loaded){opacity:.14;filter:blur(14px)}
+#roomPortal .room-backdrop.loaded{opacity:1;filter:none}
+.letter-art{height:clamp(72px,10vh,126px);margin:clamp(8px,1.3vh,17px) 0 0;border-top:1px solid #bd884c77;border-bottom:1px solid #bd884c66;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 112%,#d1a96c55 0 17%,transparent 18%),linear-gradient(180deg,#f9f0d900,#e9cf9c2a)}
+.letter-art:before{content:"✦";position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);font-size:clamp(25px,3vw,48px);color:#bf8140;opacity:.62;text-shadow:0 0 20px #dfb670}
+.letter-art:after{content:"";position:absolute;left:12%;right:12%;bottom:14%;height:28%;border-radius:50% 50% 0 0;border:1px solid #a96d3c66;border-bottom:0;background:linear-gradient(90deg,transparent 0 12%,#1e554355 12% 15%,transparent 15% 34%,#9c273444 34% 37%,transparent 37% 56%,#1e554355 56% 59%,transparent 59% 78%,#9c273444 78% 81%,transparent 81%)}

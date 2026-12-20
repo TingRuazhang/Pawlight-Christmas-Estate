@@ -1,0 +1,145 @@
+{
+  "path": "D:\\Users\\10984\\Documents\\ChatGPT\\New project\\Pawlight\\dist\\圣诞庄园_五份礼物.mp4",
+  "size": 115689726,
+  "technical": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "time_base": "1/60000",
+        "start_time": "0.000000",
+        "duration": "39.116667",
+        "bit_rate": "23401126",
+        "nb_frames": "2347"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_time": "0.000000",
+        "duration": "39.116667",
+        "bit_rate": "245740",
+        "nb_frames": "1686"
+      }
+    ]
+  },
+  "text": {
+    "valid": true,
+    "segments": 12,
+    "characters": 154,
+    "whole_letter": false
+  },
+  "sound": {
+    "unchanged_aac": false,
+    "offset_seconds": 143.616667,
+    "correlation_12khz": [
+      [
+        1.08,
+        0.99991,
+        0
+      ],
+      [
+        9.03,
+        0.99992,
+        0
+      ],
+      [
+        18.06,
+        0.99989,
+        0
+      ],
+      [
+        27.09,
+        0.99997,
+        0
+      ],
+      [
+        32.51,
+        0.99988,
+        0
+      ]
+    ],
+    "peak_db": 0.148,
+    "rms_db": -14.143
+  },
+  "visual": {
+    "frames": 2347,
+    "luma_min_mean_max": [
+      42.799,
+      64.011,
+      97.906
+    ],
+    "dark": [],
+    "delta_min_median_max": [
+      0.0803,
+      1.7486,
+      78.24227
+    ],
+    "largest_in_shot": [
+      [
+        575,
+        12.297
+      ],
+      [
+        785,
+        12.287
+      ],
+      [
+        995,
+        12.281
+      ],
+      [
+        1205,
+        12.263
+      ],
+      [
+        1204,
+        12.256
+      ],
+      [
+        787,
+        12.237
+      ],
+      [
+        1475,
+        12.228
+      ],
+      [
+        1477,
+        12.228
+      ],
+      [
+        1207,
+        12.22
+      ],
+      [
+        577,
+        12.219
+      ],
+      [
+        784,
+        12.211
+      ],
+      [
+        574,
+        12.21
+      ]
+    ],
+    "unchanged_max": 0,
+    "frozen": [],
+    "brightness_jumps": []
+  },
+  "sha256": "645b2f41e950ae5c1d2b9a1a9a227661108779e1ff7ff80f5e02ccb702b6d025"
+}

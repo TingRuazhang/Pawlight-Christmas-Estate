@@ -1,0 +1,28 @@
+{
+  "cover_luma": 76.68,
+  "in_cinematic": true,
+  "cine_progress_seconds": [
+    0.3199,
+    1.535
+  ],
+  "letter_fits": true,
+  "letter_characters": 629,
+  "in_hall": true,
+  "gift_count": 5,
+  "letter_on": true,
+  "letter_paragraphs": 19,
+  "letter_exact_ok": true,
+  "has_raw_asterisks": false,
+  "wish_on": true,
+  "wish_input_available": true,
+  "wish_input_hidden_by_default": true,
+  "sky_wish": "祝你2027年，平安喜乐，万事胜意",
+  "sky_blessing": "新年快乐，陌生人 · 愿你我皆是这人间的幸运儿",
+  "photo_modes": {
+    "mode8": 8,
+    "mode4": 4
+  },
+  "restart_ok": true,
+  "console_errors": [],
+  "page_errors": []
+}

@@ -1,0 +1,82 @@
+{
+  "full": {
+    "exit_code": 0,
+    "elapsed": 33.06
+  },
+  "arrival": {
+    "exit_code": 0,
+    "elapsed": 23.38
+  },
+  "compatibility": {
+    "exit_code": 0,
+    "elapsed": 57.5
+  },
+  "edge": {
+    "exit_code": 0,
+    "elapsed": 15.48
+  },
+  "night": {
+    "exit_code": 0,
+    "elapsed": 43.94
+  },
+  "fair": {
+    "exit_code": 0,
+    "elapsed": 29.45
+  },
+  "palace": {
+    "exit_code": 0,
+    "elapsed": 61.29
+  },
+  "memories": {
+    "exit_code": 0,
+    "elapsed": 13.49
+  },
+  "hangers": {
+    "exit_code": 0,
+    "elapsed": 23.66
+  },
+  "album": {
+    "exit_code": 0,
+    "elapsed": 7.55
+  },
+  "book": {
+    "exit_code": 0,
+    "elapsed": 28.75
+  },
+  "post": {
+    "exit_code": 0,
+    "elapsed": 13.98
+  },
+  "fireworks": {
+    "exit_code": 0,
+    "elapsed": 22.95
+  },
+  "quiet": {
+    "exit_code": 0,
+    "elapsed": 23.22
+  },
+  "globe": {
+    "exit_code": 0,
+    "elapsed": 34.41
+  },
+  "gift": {
+    "exit_code": 0,
+    "elapsed": 27.39
+  },
+  "tree": {
+    "exit_code": 0,
+    "elapsed": 8.13
+  },
+  "clock": {
+    "exit_code": 0,
+    "elapsed": 24.46
+  },
+  "window": {
+    "exit_code": 0,
+    "elapsed": 24.91
+  },
+  "playback": {
+    "exit_code": 0,
+    "elapsed": 78.24
+  }
+}

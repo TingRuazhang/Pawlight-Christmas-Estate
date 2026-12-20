@@ -1,0 +1,834 @@
+{
+  "sha256": "0a9184d73aa3b330ff821ed71c582265b2a9978c90e849359211acdffdb37a20",
+  "bytes": 865780001,
+  "count": 206,
+  "uncompressed_bytes": 896091844,
+  "file": "圣诞庄园·冬夜典藏.zip",
+  "entry": "file:///D:/Users/10984/Documents/ChatGPT/New%20project/Pawlight/tests/winter/collection-study/0a9184d73aa3b33/%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD%C2%B7%E5%86%AC%E5%A4%9C%E5%85%B8%E8%97%8F/%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD%C2%B7%E6%94%BE%E6%98%A0%E5%8E%85.html",
+  "files": {
+    "一册冬天·八张回忆.html": [
+      6907560,
+      "c3529883edcdb223ac3623a4126924b771f44897e3462062f6537aa3a744ccfc"
+    ],
+    "圣诞庄园_为你亮灯.mp4": [
+      91852592,
+      "63d997fc94071d68e1978813098058f5ffbe49bef8dfd12c21203ddb3e181b4b"
+    ],
+    "圣诞庄园_五份礼物.mp4": [
+      115689726,
+      "645b2f41e950ae5c1d2b9a1a9a227661108779e1ff7ff80f5e02ccb702b6d025"
+    ],
+    "圣诞庄园·放映厅.html": [
+      1071957,
+      "26bbb3338b02ea2fd94eacb17186100e598e4a237beee6460080ee073580b779"
+    ],
+    "圣诞庄园·离线互动版/audio/star.m4a": [
+      2957074,
+      "de672eb78c8bc88b60b51b33f8e1bfd5377b3a45a7c9786d8b37fc601a12e0e5"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_01.png": [
+      3403879,
+      "6f5429f6bf0ce545073f527cb078dd0693f87c93a54eb4c151ec5bb001b25aa5"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_02.png": [
+      2555915,
+      "b9e5aa339acf5df6a84da0eaf41f04f611da7db8565eac0ab8450871fa7ed25c"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_03.png": [
+      2751866,
+      "780af31b776d7aed36649cae29a7d20bed69fb85e471c9b08eeaf4a8d7e19a86"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_04.png": [
+      2968964,
+      "85317133b2619ecb54b556c54747eda88916e8ebf1327d4173f4739815888256"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_05.png": [
+      2383960,
+      "4f3e13746a59391a0349df1bda5557966e677b923cb1ef3c569e209883f7695c"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_06.png": [
+      2953693,
+      "a043deebd04a3fb0b93b9597b792adba980ca88cac7e23d64822f8d2b984a97a"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_07.png": [
+      2762746,
+      "76cf0fa5a225d699e72c65a8598145c61d7704b3e161f5a40ea033087e6fdd7d"
+    ],
+    "圣诞庄园·离线互动版/pictures/user_08.png": [
+      2694417,
+      "842345c73a6c77b40fb9f9c7ddc16635daaee7b0c741da56d08c843b6fa1b447"
+    ],
+    "圣诞庄园·离线互动版/scenes/fireworks3d_loop_0000.png": [
+      3365677,
+      "4a93495715a3af5cfeed2419eae914475493c4ebd1a0d59c0110537816723647"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift0_0000.png": [
+      2807617,
+      "44b485512555a6f1dd2d1706a875eaf0cce59b1bcd356f236225a31691c1ee47"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift0_0058.png": [
+      2961148,
+      "a1ad68cb32ebbd7400b83de6a5929e614aad2594356f714033ee2830a5d309e7"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift1_0000.png": [
+      2807937,
+      "3b2b9ee968deb824d38695ca395c87a362c4fb4b85ef139eca7ce26563c3b179"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift1_0058.png": [
+      2768424,
+      "8aaad25fc609897ca9159758d299a2bb81fac447e4457290c210ec3e7d753b6b"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift2_0000.png": [
+      2807961,
+      "c9d8a6203b0a39fbc0d972b4994b5dde972c733a6be96fa8c28da2975bfdb0b0"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift2_0058.png": [
+      2768042,
+      "d08fcb360a829cdb6f0a32391922e7c3929c6599a4c30ff6a58b206ddc8b0ef5"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift3_0000.png": [
+      2811378,
+      "9f47b4af1e8779c84fe5696759807d3a519869dd9bf0f8a4199526b4fcb31ec7"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift3_0078.png": [
+      2881951,
+      "501c2dd7b2bad59299434e139fefecd07555454fb300d83c4fabc1246bb1c1be"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift4_0000.png": [
+      2808106,
+      "2855f8407ad239b8950992b2615c6c6a1dbbcff4ef8fde4530976dcd2ac73d84"
+    ],
+    "圣诞庄园·离线互动版/scenes/gift4_0093.png": [
+      2707597,
+      "562bda1e2f3c14c763c488b07cfcc73fccedae8553e67923df1557ffe40594a6"
+    ],
+    "圣诞庄园·离线互动版/scenes/hall_all_placed_0335.png": [
+      3233745,
+      "4335d511ed73daba30b189d7ae597718d34cefaa66b1ad504b1443476818ae68"
+    ],
+    "圣诞庄园·离线互动版/scenes/hall_empty_boxes_0335.png": [
+      3196712,
+      "4194c231b8fd145168288d9386a65b689a94b11cf828cef627447bf6c78eef39"
+    ],
+    "圣诞庄园·离线互动版/scenes/outside_0000.png": [
+      3372054,
+      "771a345d1c02b4ff66707a6c35df5c821a3ef029085650f01ad4a85d25c2b10a"
+    ],
+    "圣诞庄园·离线互动版/scenes/photos8_0335.png": [
+      3206451,
+      "5d98d972cc4e57ea3948adbad87e9de53a75f2cee2a718c8ed632956c6b0d911"
+    ],
+    "圣诞庄园·离线互动版/winter/album.css": [
+      6186,
+      "98d72a76be528d58de71428fcfa0b62410b7d8ede5dabdc440598aafea2a4b17"
+    ],
+    "圣诞庄园·离线互动版/winter/album.js": [
+      9464,
+      "ad88f618a789ef320e393f578bad4db722ad9efaeeab6ff8fafa070300368fbd"
+    ],
+    "圣诞庄园·离线互动版/winter/arrival.mp4": [
+      67206200,
+      "ca1369da5b69a7c11a7fc8b2f87a7564ae354431212f0b4f0ce4dd21ef855994"
+    ],
+    "圣诞庄园·离线互动版/winter/arrival.webm": [
+      89407234,
+      "012da1ba6fa725743122aa4a4efdb1ea7ba00b054b063f21116f6dd3fe0afe75"
+    ],
+    "圣诞庄园·离线互动版/winter/art/OFL.txt": [
+      4360,
+      "3b6217ec96acf106438a0917f4ee8dd3cae3c6adef25ac8f2705e844d7bf7abe"
+    ],
+    "圣诞庄园·离线互动版/winter/art/bells.webp": [
+      149780,
+      "12294a33f8e3a9e610017cc02af7474291e5c82531f1ff2e4fa2f22f6965c813"
+    ],
+    "圣诞庄园·离线互动版/winter/art/estate.woff2": [
+      370156,
+      "535ae470b315d7816eb41a6049e5512156c443e9a3226af088b9c07601a4be01"
+    ],
+    "圣诞庄园·离线互动版/winter/art/gala.webp": [
+      195930,
+      "588afbafcb5719b8b0959c0e9ec78fb118cc33217611c0e2460e6d8092ee57f5"
+    ],
+    "圣诞庄园·离线互动版/winter/art/ginger0.webp": [
+      35932,
+      "036820f6deb7427c4f7231e5e24bc3fe3c29db0ba4b4910ccaabbbbcf31f61fc"
+    ],
+    "圣诞庄园·离线互动版/winter/art/ginger1.webp": [
+      35162,
+      "abf23fc573d344c28ca5d2789e74e0e766280b482713d3c952caead0c0601b31"
+    ],
+    "圣诞庄园·离线互动版/winter/art/ginger2.webp": [
+      35332,
+      "e890af43db12f708b1cef05532b20fcca4ce7e6259a2fe45e1fbe058ee3e3593"
+    ],
+    "圣诞庄园·离线互动版/winter/art/grain.svg": [
+      350,
+      "5d9de496a7eda211c749ea4a01736dd3e904af36ad106f748c64bf46e35bacd5"
+    ],
+    "圣诞庄园·离线互动版/winter/art/kitchen.webp": [
+      151842,
+      "c00b13ec95c70ee31340023e47372df1a4da1371938b4e4a5b894c7899356050"
+    ],
+    "圣诞庄园·离线互动版/winter/art/lake.webp": [
+      161944,
+      "96ae17f793de7f85c76aa4668271d3ec9236c0e3570f6c880a0f9e42c74cdc5d"
+    ],
+    "圣诞庄园·离线互动版/winter/art/letter2027.png": [
+      8497481,
+      "d4ce1d3e05c16d237a832467fa889ed187053bd73cae286ca2ac87f5dd83c7d1"
+    ],
+    "圣诞庄园·离线互动版/winter/art/mini0.webp": [
+      27742,
+      "6b4ea048b863fa146cba0204374918d6e932ed1bcf405c7c6d3c41cd84ad005f"
+    ],
+    "圣诞庄园·离线互动版/winter/art/mini1.webp": [
+      27270,
+      "ae2376021e3737ee338ee4000ca7bcbd3634e4bb6fec201b9ec740e07d589334"
+    ],
+    "圣诞庄园·离线互动版/winter/art/mini2.webp": [
+      26792,
+      "b767874a8c03eca0dace22b3e34739bfc17a6ec2d3b582d9543b58a237a78f29"
+    ],
+    "圣诞庄园·离线互动版/winter/art/panorama.svg": [
+      494193,
+      "b61bb509057cceb0acc0b74e534db9e95149815f2dfb7c4f3d4aa312c60cfb1b"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print0.webp": [
+      12552,
+      "c620730f06ccb7f2243536845aeabd3532f60d1eaf48040853cf12569c367062"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print1.webp": [
+      10786,
+      "1575d764fed5de116b72fed468bc7a88a4df9adf6af2c4ee83dcce1a08dc3487"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print2.webp": [
+      8088,
+      "ac66fda3e9d50f23ef762a790974663050b67836b9b46ce8edcf31a6c8418cf8"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print3.webp": [
+      10678,
+      "0ec9a9bc2638f686fde448a7ae7dd6982d5d21613fdb2a50886de486042e3082"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print4.webp": [
+      17588,
+      "421c2ee120839187d01de68f17822fc21c36dd03e8450a1988c57cd7a2023197"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print5.webp": [
+      25134,
+      "662e1319096e444bd2810de92ffe6202bac09b042dd8390762f1a22529518edf"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print6.webp": [
+      23042,
+      "1eceb8ed5a52015ac1b91bda829b0e8a5f603c4e90c535d52fa989cf6857ed5b"
+    ],
+    "圣诞庄园·离线互动版/winter/art/print7.webp": [
+      15676,
+      "be4f91188c723ab2f3940b51b32c721a882a4efee05455ebed51a3527212ca62"
+    ],
+    "圣诞庄园·离线互动版/winter/art/seal.svg": [
+      10675,
+      "0a8e22e1c83a0203e8a5d406e283383b5e2a3fecf08afd804d5b7425219103dd"
+    ],
+    "圣诞庄园·离线互动版/winter/art/spray.svg": [
+      92172,
+      "5059ecd2e7ee8df9cf42f1881d103821d202431b25a41a939e1eac3bdace0edb"
+    ],
+    "圣诞庄园·离线互动版/winter/art/station.webp": [
+      172762,
+      "1d17ef42894eb8a795dbc1d69078157ecf62a79d4bf73cfafde5de18fc1bf94a"
+    ],
+    "圣诞庄园·离线互动版/winter/art/yard.webp": [
+      161206,
+      "53fe4675aa5af5c3832697c29004e45ebc927541a9065684c9555d57f98d67be"
+    ],
+    "圣诞庄园·离线互动版/winter/atelier.js": [
+      8924,
+      "3636030f382fe23de87d7667ec15e89695c6ce366a0f7b20a576ef875e5c0d6b"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry.png": [
+      3131897,
+      "3dc0b5a17ad25e82062ca6c8f67b1c26d1908636399707bd18c4579557ba4e8b"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/00.webp": [
+      83842,
+      "2d1c9bbf1cb475ce04ca7424f214426da128c5320f0e595a82d6a54945a0dddc"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/01.webp": [
+      83094,
+      "0cd6c39df4ef2efd3662b005dfcac0dbcd3fa8729ac4a6e61b6a96860a11c41e"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/02.webp": [
+      82476,
+      "f4d10f64b9f5e3c97a26ef9f2ccba610b82df3f4fe6a0d8a162428892bb1aa22"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/03.webp": [
+      81862,
+      "a2fb2e11575394f602e65840bdce3d44206dd0214e5ecb431707d1010012df86"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/04.webp": [
+      79184,
+      "47d555256066064cc096e8391be89a4ae4489c38540f43bf11d2f53623d35c98"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/05.webp": [
+      78514,
+      "c357cddc3312bf95d23648f3d51e3da4a4b5670768b0e54a7cfcef39f37bac81"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/06.webp": [
+      79876,
+      "071034d1f39b5e402cf2d4166ba8c61ce6675c3428a5c42c389309c8cbb09c9d"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/07.webp": [
+      81336,
+      "12bf2b63dbc7fef3967ddf75c07f583d78715cd74009060e255cc2727f6a123d"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/08.webp": [
+      81086,
+      "61648ddf1e1c0722fe459a0d2f975ba44a32333c754ec9c91ccf70404309e168"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/09.webp": [
+      80736,
+      "f3cbed3dc5e049ecc4339411917353b9956507a7be2609cc14b964665d039450"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/10.webp": [
+      81330,
+      "8125ee93a90ee3a3e6458ddeb9cb83e1f0c94ec88ed58462034fb267fa86df11"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/11.webp": [
+      77692,
+      "1f9421195dba31b703c9a312ab28144e696b7c3ff385cc7abb564e24dc9f3537"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/12.webp": [
+      78190,
+      "69b1c45c73bf3c8c71343c7b1808bd25b910cceaa010c8347672a8da38fc6dee"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/13.webp": [
+      78644,
+      "810ff714849f05f72c1b45ece5c2a8d969e694ee0c0ffd331aad99eeab716f30"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/14.webp": [
+      81740,
+      "ff2dabe9a0fcc23518f43400ad10726e96a8f161cd26b773c4a30dab4f5bd7b7"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/15.webp": [
+      79626,
+      "b33330929e85b051b00122806a3905eb483b26c0d373549bb1c1c01ab950ba94"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/16.webp": [
+      82804,
+      "dbf34f9b6d8804d8abe7d86f7b2b1fa317c0b60bf2d61e945e0d7cc9e240aced"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/17.webp": [
+      83480,
+      "b11950cd7e423561b2bdcc315531ee8a2b510046b2ab3964f734304d5face58f"
+    ],
+    "圣诞庄园·离线互动版/winter/belfry/18.webp": [
+      81490,
+      "cc4b21da929c4e8cb6498d772fb4089dbec5867007d0b040aa1e7dd000bc1dfe"
+    ],
+    "圣诞庄园·离线互动版/winter/bells_full.png": [
+      3258269,
+      "cab9dd551fcbc270a73ed6fe173f7e4d4ebc6db3656347ab5739c7bcead9b06e"
+    ],
+    "圣诞庄园·离线互动版/winter/binding-stock.js": [
+      5446456,
+      "944ca6ab883316c95c3e0056307e1dd02c63ac016134dc881c958a11801a3975"
+    ],
+    "圣诞庄园·离线互动版/winter/book-reader.js": [
+      18981,
+      "eaa076339692e79a07ff961c5f74df269ae8747d39a02d16430b9cf32dec95fe"
+    ],
+    "圣诞庄园·离线互动版/winter/bookbinding.js": [
+      7431,
+      "30246775575ccb61a8c96b4dd561e8b839f4d641f656850cb2fb939d4d552358"
+    ],
+    "圣诞庄园·离线互动版/winter/captions.js": [
+      642,
+      "a9845180bc7b3d0676e7c2c7bafa274bc5e2170d2b77dbecb70afa9b84507b1e"
+    ],
+    "圣诞庄园·离线互动版/winter/carillon.css": [
+      7869,
+      "10a8e167dabe302293c0ffca388dfcba57c683e52bdce6ece193942ce62d30e0"
+    ],
+    "圣诞庄园·离线互动版/winter/carillon.js": [
+      14311,
+      "ec7aaa845bc81448a01dbe17741560711b0573864ee0498b960f02a1fa4741bb"
+    ],
+    "圣诞庄园·离线互动版/winter/chimes.js": [
+      1059,
+      "c9e1100d208dcfe55c2cf41845b382ab713ee1427337000dc7e3ca70e1055952"
+    ],
+    "圣诞庄园·离线互动版/winter/clear.png": [
+      3011000,
+      "41e9bb0baedf6a8648ccf73d5e4eb20eb95561a44ae9336e852f7d24fe30144d"
+    ],
+    "圣诞庄园·离线互动版/winter/clock-stock.js": [
+      27500,
+      "b270ca89961be6ed4686d593f6b96b7880b9b135fa9fcc28cc68ca437d4faa44"
+    ],
+    "圣诞庄园·离线互动版/winter/compat.js": [
+      126,
+      "4b0470bdd1506cefadf58ecca778112a91d5c4ceffbc3b38a02c7d9afd3b1bd3"
+    ],
+    "圣诞庄园·离线互动版/winter/constellations.js": [
+      4561,
+      "5e5818f7814a2f7c3e2d7b9a014d75ca5cae0d5e40d97040ae9a637bc775d353"
+    ],
+    "圣诞庄园·离线互动版/winter/finale.js": [
+      8329,
+      "588134f3f468573bb020ace45b38c1a9ef1509c89d5f2c5a9d321e89ce42386a"
+    ],
+    "圣诞庄园·离线互动版/winter/fireworks.mp4": [
+      12771101,
+      "4e1ffdd44c58b8a4dff43fa6d3f46ca3dc7afd7e35860b0963f6c6a7d4b7d522"
+    ],
+    "圣诞庄园·离线互动版/winter/fireworks.webm": [
+      18788532,
+      "14115156058614d25950af5ad4be87890534e15f9068a04fb3e9e25e0bd1802f"
+    ],
+    "圣诞庄园·离线互动版/winter/gala_fair.png": [
+      3571438,
+      "8904632a1ea754b21766d93a0318d7444e9a6b605d9d82b17738a893f2f2bb26"
+    ],
+    "圣诞庄园·离线互动版/winter/gift0.mp4": [
+      12508734,
+      "6f3a91a8f892d2ad13ef4034cfd460679aa480870973a1406210cd32f55af98c"
+    ],
+    "圣诞庄园·离线互动版/winter/gift0.webm": [
+      11970209,
+      "4cbe03cd7f00ab8e378cf2c93c8019638e16104148de005f255ff9d194748f40"
+    ],
+    "圣诞庄园·离线互动版/winter/gift1.mp4": [
+      10524006,
+      "e8a2bd96dbe2396e3f5ff1e72d9dde7a4ddb1299db2e202cdc1d2c7f4239a966"
+    ],
+    "圣诞庄园·离线互动版/winter/gift1.webm": [
+      9813721,
+      "27a69d3a14d4f0243dbbdf02309a7082c3937e4976d4e2211e13abc817d4bd9a"
+    ],
+    "圣诞庄园·离线互动版/winter/gift2.mp4": [
+      10749940,
+      "4a8fbc75ff0af8c1c131a87a2ac2deed2a5a5a98c41cddd3d0e47a886c2a6416"
+    ],
+    "圣诞庄园·离线互动版/winter/gift2.webm": [
+      10172864,
+      "50cf3990d9ab140ee759f9438242ad14887194376eda0e27a29a3fd03bec29f8"
+    ],
+    "圣诞庄园·离线互动版/winter/gift3.mp4": [
+      13672048,
+      "e56470679bb772f3d89b89725191d8c4a6fa29be33cfbe77e95114c91b74040b"
+    ],
+    "圣诞庄园·离线互动版/winter/gift3.webm": [
+      14034459,
+      "b99e19ebe6f1f59e2691da12a57f77e4f4243684b3db9f46209711840fcd6599"
+    ],
+    "圣诞庄园·离线互动版/winter/gift4.mp4": [
+      11578619,
+      "bdd8b9cafed42efae7f50f2d14c5b2d3ab921dda43e7db04ed79c7811459c68a"
+    ],
+    "圣诞庄园·离线互动版/winter/gift4.webm": [
+      10435871,
+      "e83de1482772c527cb520181efc3213b590af03a08fcc30906096a12ec736946"
+    ],
+    "圣诞庄园·离线互动版/winter/greeting.js": [
+      8308,
+      "f1d53c8b94db18075fbaa0bfb9965a0febe229069ce2d625adb12a5d4f87b60e"
+    ],
+    "圣诞庄园·离线互动版/winter/hangers.js": [
+      35428,
+      "d45c1b6f10c8fb3e88060fff060cb388bd7b696151f261070ed3b2c94bf0b81d"
+    ],
+    "圣诞庄园·离线互动版/winter/hearth.mp4": [
+      381659,
+      "c84ef833685e4ce68d537cd9f14ad23eeeb2cafad75598cd3e0d9ee5d9d2e3b0"
+    ],
+    "圣诞庄园·离线互动版/winter/hearth.webm": [
+      497436,
+      "943e62841dd346402b3eae39c74ac1733aaed36d20666cde64d25ab622a894fb"
+    ],
+    "圣诞庄园·离线互动版/winter/keepsake-data.js": [
+      893924,
+      "63a993c4576b210c92b642c80673b5c9f063d396c4f5f5090ba0afb8265bb49d"
+    ],
+    "圣诞庄园·离线互动版/winter/keepsake.css": [
+      3952,
+      "ddeeb8e3a58ec06e92c822d156d9de86308cbaa88e7b75e5b8b5fe3add010598"
+    ],
+    "圣诞庄园·离线互动版/winter/keepsake.js": [
+      16398,
+      "81b5b4dbf78d9d07e32cffbe086f5aa95010ec00f1c15b3b6246ee62ee0ddfdc"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen0.png": [
+      3074375,
+      "450f0c3a7c5c6fb7e7b980b0cc64d6f410a3aa05a56721f39693d0a47b0e3471"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen1.png": [
+      3104852,
+      "0f297c5bcc8fd9817218017aaff33f70f10ffc7a9733b581e346a43dd588ad6b"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen2.png": [
+      3200563,
+      "904ac3376555ba7cab284f8b5b3d1571fd967fcb854a7cef2cf35e56039db940"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen3.png": [
+      3173895,
+      "4b3f0ca7c0c3f1ab58bc3e4e8cdbdd5fd2465dfd4bd86a3cf01046fe773821ce"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen4.png": [
+      3189804,
+      "8cf2971f9f54e82d63cbec0a947c8078face46cb95a88b9497b721ce86280f1b"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen5.png": [
+      3207891,
+      "c447370446a55bc9147442d92f59d4a9de64d67e0770c2f7b0b339fd4773fb40"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen6.png": [
+      3183926,
+      "77e0b08aa6c460885e8e8fc37ca24b4a562f5884a4bf634941bb83907b0fe499"
+    ],
+    "圣诞庄园·离线互动版/winter/kitchen7.png": [
+      3200092,
+      "a9984a93db2c202416b3ba7a60d086bdbf2679035675afca021b106eee702951"
+    ],
+    "圣诞庄园·离线互动版/winter/lake.mp4": [
+      9328392,
+      "1b0bb699cf3714acc9759a4c6bf76d868407a4d39a8dc4de96cc3b46103ac9c3"
+    ],
+    "圣诞庄园·离线互动版/winter/lake.webm": [
+      10703184,
+      "afcc9e98c664c0ed1492be2d1a9411389a8b1cd3b3a3ff0019b9627c7e8c52a3"
+    ],
+    "圣诞庄园·离线互动版/winter/leaves.js": [
+      7787,
+      "239848b26a8c6febbdc096095864a78bdfd092d1274b6607f66f249e19087920"
+    ],
+    "圣诞庄园·离线互动版/winter/letterfile.js": [
+      11329998,
+      "fd15cad59c5b9b7d7513e54e1f3fa3a766682a6d4e1244d50a643682d0782b74"
+    ],
+    "圣诞庄园·离线互动版/winter/media.js": [
+      130,
+      "cb38561e5217f0a590dffb548fdd631cc7e7936bd6b01f70429765523f36077e"
+    ],
+    "圣诞庄园·离线互动版/winter/memories.css": [
+      6981,
+      "2ac64fa3bbbee4c0a06148691dbbb4db72450998a2d1ad5484452d312b9626f2"
+    ],
+    "圣诞庄园·离线互动版/winter/memories.js": [
+      13681,
+      "717bea7bbc2f3b7adede639c03d5fad078c333bf0e1c1920e48554a9f39f883e"
+    ],
+    "圣诞庄园·离线互动版/winter/mirrormere.png": [
+      3303951,
+      "a2f0dee14d8fd808091711a6463eaa77b6a517aae91284d2acca5463ec3dbe38"
+    ],
+    "圣诞庄园·离线互动版/winter/palace-stock.js": [
+      7124301,
+      "8ab61be8a9891bed674ece2d056f65e7a6327ca82deea73be70546fa56d3ad33"
+    ],
+    "圣诞庄园·离线互动版/winter/palace.css": [
+      2592,
+      "e35bc25545ac24ff1555ba9fe706219a79a01cc843ba1d7d41791221a32e8c19"
+    ],
+    "圣诞庄园·离线互动版/winter/palace.js": [
+      12394,
+      "2f6acac28f399e9160293e038d976058aef93e405a535fbe6da0c135cce7fdc6"
+    ],
+    "圣诞庄园·离线互动版/winter/palace.png": [
+      3366319,
+      "ef853161c51c8e6256421baa959c433071a1fe39b5e207e0e371dddbb0a3fc66"
+    ],
+    "圣诞庄园·离线互动版/winter/palace_dusk.png": [
+      3202497,
+      "de2c4f34804aaea1dc23030e3566bbf56aab1a9c446bad359bfb864d76fb8805"
+    ],
+    "圣诞庄园·离线互动版/winter/paper.css": [
+      10752,
+      "6f096834b4bc7ebb238d66e5b1a53ca4405f23d3561473f5ddcab24a24ac9f9f"
+    ],
+    "圣诞庄园·离线互动版/winter/play.js": [
+      17090,
+      "e6d9a7850350f220da70fab21532b27d80dbc3f77ed002f7c1f15b8f05ab3e92"
+    ],
+    "圣诞庄园·离线互动版/winter/post.js": [
+      14856,
+      "95e4ca4bdbbe0813451254051d98c7558f5eea8dc1a7bdbb17ce935207c9a703"
+    ],
+    "圣诞庄园·离线互动版/winter/poststock.js": [
+      6729643,
+      "09af446257e134c6ea069e4c2a99665d01e72172fb2dae6bc6963ed5432796ec"
+    ],
+    "圣诞庄园·离线互动版/winter/projection.js": [
+      1006,
+      "1bd52a1fec481c54b982d8121655ae99d4dfdd329c76915013e101b139c57f24"
+    ],
+    "圣诞庄园·离线互动版/winter/rail.js": [
+      12009,
+      "73eb7601fb45f2c896bb2240bbd83c4c94d05d323c8d42a778df2f3efe572717"
+    ],
+    "圣诞庄园·离线互动版/winter/rail_station.png": [
+      3344277,
+      "124d3446a4c1e52871d16126554219fd262bfb957c67cf33adc7b0e981d70937"
+    ],
+    "圣诞庄园·离线互动版/winter/roll0.mp4": [
+      412329,
+      "a11f5d551a7c1bafe92ef383603e7ccc19b2d6450d4ae677efefdafd635ee3b5"
+    ],
+    "圣诞庄园·离线互动版/winter/roll0.webm": [
+      274306,
+      "aca5632abe80ca0b364d409f876196f33826ebb01cf1d55f557ab4b72ca26277"
+    ],
+    "圣诞庄园·离线互动版/winter/roll1.mp4": [
+      492608,
+      "f3e637fd669fce860d0e377ae47a541da9e1894caa735f60e50c42fad91c789e"
+    ],
+    "圣诞庄园·离线互动版/winter/roll1.webm": [
+      313705,
+      "9f75c54307d512768945cbd18d3f0edb1b1498281a9df6337de65671c1223850"
+    ],
+    "圣诞庄园·离线互动版/winter/room-press.js": [
+      2861614,
+      "3eaef0a31d5587c13a6f4724e95e9bf7880cd6896b2987a6af6440c93e22d314"
+    ],
+    "圣诞庄园·离线互动版/winter/rooms.css": [
+      22407,
+      "f08b0c3d1b949077fe27ea3e7a73a2e32d5ac9cc70b6635386c49f4048b587d6"
+    ],
+    "圣诞庄园·离线互动版/winter/rooms.js": [
+      15573,
+      "e8e493f7a7a54509b8bda6f59fa245631b89d59a2c471808c8d0658f1362023b"
+    ],
+    "圣诞庄园·离线互动版/winter/sparks.js": [
+      5087,
+      "1d8d075a4bb731451618c904102ebb966a333a17ec4e27cac3bbc45a80eaebb1"
+    ],
+    "圣诞庄园·离线互动版/winter/star.webm": [
+      4101910,
+      "3554f2f1fcfa7b936c0d6e3e6d482a5b169bd70ba7185baba57e32ffa42fb913"
+    ],
+    "圣诞庄园·离线互动版/winter/starscore.js": [
+      52946,
+      "0f44114a96ee5668fb8159f9d07930fdd075c18d460cf50872163ad8224d7fef"
+    ],
+    "圣诞庄园·离线互动版/winter/station.mp4": [
+      9383400,
+      "debc35beb35308174b5c8b2aecdd615845b6fbe0a4f5bd8b3ec37901b8c37dcf"
+    ],
+    "圣诞庄园·离线互动版/winter/station.webm": [
+      12973634,
+      "38d15c411e059fd292d2be2a80b535bb2ebee373b680a9d3c74f80f3ac39f3a9"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_0.webp": [
+      420524,
+      "c319f4623ad4af6fdf2c3cc2a52c0c9694169a4e7d4404bbd6ef0ddfc4218b00"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_147.webp": [
+      422200,
+      "9f7d693e24d27971642065ed84e5047cca09ec43d212db885ee7323e1c52e8c5"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_284.webp": [
+      304608,
+      "a124debd4281bed3ce8cf52eb4f4473c9f053710345aca39d67dc5d5d493a762"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_379.webp": [
+      144978,
+      "3371e0d1103160ff827e545fcdc2191f221feda34f3980bb6f61d3f81780db0b"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_479.webp": [
+      217428,
+      "9fcc77b0ba398008a334934b74935ce9c9b6daba6b6637d14a8116bbdd8a7642"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_551.webp": [
+      183512,
+      "30a45e3097778c3ada11425c7d9c118c0b8746a948022271746cfe05c2a8378c"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_624.webp": [
+      267260,
+      "2e19f0fc7a4961f23311a1cf7e5852169df9ec581f416d51258accbfc2439069"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_741.webp": [
+      337436,
+      "a5e2d10352fa42a6af7512f43e3c004103649624a982f910cb38cf40745447ab"
+    ],
+    "圣诞庄园·离线互动版/winter/stills/arrival_839.webp": [
+      349618,
+      "d319c9650849b0dcac26ba5529b32d7168d05cd32a10d4e6844c2c401944805b"
+    ],
+    "圣诞庄园·离线互动版/winter/timepiece.png": [
+      5234750,
+      "3c84e7a4f39002e97ebe21dcd39ab3f583b272b6307279fa6632467ecf09a397"
+    ],
+    "圣诞庄园·离线互动版/winter/weather.js": [
+      11348,
+      "c88e481f333b4d9e593317e2bd77960afc2952b6a98027abefd63d41c022e752"
+    ],
+    "圣诞庄园·离线互动版/winter/yard0.png": [
+      3196899,
+      "d90e14eb08dadbb75326f06082beb8f39c6a89dfa5ec5a2bc8a160ebb161b988"
+    ],
+    "圣诞庄园·离线互动版/winter/yard1.png": [
+      3203208,
+      "61df0730241ebcfc34bc7ef9c6b15d1847844a4c4ce9f7421ef651e6f6a93a70"
+    ],
+    "圣诞庄园·离线互动版/winter/yard2.png": [
+      3198013,
+      "f4ee483dcfdf0479a044f7957925cf0a69468e54e30a94fcdb12260594815a5f"
+    ],
+    "圣诞庄园·离线互动版/winter/yard3.png": [
+      3221136,
+      "40f217bc00fce226449ba845d41b24467010173d9a3ad89692f61f7e81f8a86c"
+    ],
+    "圣诞庄园·离线互动版/winter/yard4.png": [
+      3283424,
+      "3d840a575ee8b98d43d2b51979fe2908422162c2996ee19c444866ee9f5a5c70"
+    ],
+    "圣诞庄园·离线互动版/winter/yard5.png": [
+      3280185,
+      "7bca40fe842f539c9de734874f64fb2593bdece5aeba0a3e9d137fbfe333869c"
+    ],
+    "圣诞庄园·离线互动版/winter/yard6.png": [
+      3269243,
+      "a5dc1da21c60435600ab57b9d7b320b5f7fd058d6b4ee108a545eec3e34e9641"
+    ],
+    "圣诞庄园·离线互动版/打开圣诞庄园.html": [
+      145682,
+      "fb7fd6f62277ffdfa54bd2f21bf42d3a19fe5dfe99cf580987b3cd05ae3bfcb8"
+    ],
+    "圣诞庄园·离线互动版/离线版说明.txt": [
+      4225,
+      "1decf080101bf53ab5d5143085b164b93962847b68fac2f5ff1371b2277ed1e6"
+    ],
+    "字幕/圣诞庄园_为你亮灯.srt": [
+      820,
+      "7e3440ce57f3c71ae3b4572b1752f33cd16027b0a8d530c3e19e3e083989c511"
+    ],
+    "字幕/圣诞庄园_五份礼物.srt": [
+      906,
+      "bb3251c686ca2a5caaabea9f585880d2ab11bc457b48a6e39143b444b7066b7d"
+    ],
+    "放映素材/写给素未谋面的你·2027.js": [
+      11330003,
+      "9987bc799e992b6eba13a7bdb89c372d8b83d069815ff401741930f2c3b963cd"
+    ],
+    "放映素材/回忆树.js": [
+      4988287,
+      "5f8803fb5e746c2dd7962e3cfe3542de3672e8fb8178e5a59b5df2eb8afe0d64"
+    ],
+    "放映素材/平安喜乐.js": [
+      4600963,
+      "5e7a92ff8f9f680a24e28e488b18ef6515d63a8de6023f67579e58bf436a906d"
+    ],
+    "放映素材/新年烟花.js": [
+      4197143,
+      "3efeaa5fa6008d850625270c7e5ec12cbb2531412f589ec3ecd4307d3b6a9b71"
+    ],
+    "放映素材/星灯集市.js": [
+      4761947,
+      "275cacf90a3eeaa0bfd929039ffc6ad66b5977465b213e5fa7f5fdc06b4bec47"
+    ],
+    "放映素材/最后十秒.js": [
+      4030515,
+      "f8cba06dfa56f767786cea91c331a604b29b86a539cf683254885681c2b3459b"
+    ],
+    "放映素材/极光雪花.js": [
+      4281019,
+      "3b39bc37a937ba4e586b5252fe92cd0f03a5b6975f308f68011f859c16db68fb"
+    ],
+    "放映素材/湖畔星光.js": [
+      4345443,
+      "6eb41adf3d003e79db9d7ac566724655db4f2f4199fcf9aab7cbd75a204bab0e"
+    ],
+    "放映素材/灯海里的平安喜乐.js": [
+      4688371,
+      "9a3b15e30396651bf43e52f23f329e47899b71c4d558414ff3ef32c9c7ab7de6"
+    ],
+    "放映素材/送给素未谋面的你.js": [
+      4556967,
+      "6f8caaba5a7858e34e9ae5c12c9b82f5a7cece6cda5642a3a0cca68006dff607"
+    ],
+    "放映素材/金色列车.js": [
+      4363959,
+      "baf32d155dbeda62a22365c09728ee0a1b5d9fca092427527e43503bb89c61c3"
+    ],
+    "放映素材/雪中的庄园.js": [
+      4157275,
+      "edee8b40954f665cd6c53168136db719570212db277e646f5c974972f4fbbc2f"
+    ],
+    "放映素材/雪停以前.js": [
+      3961427,
+      "82497adb441db361401caf0aae9ebfc2d42a41f9fbdeb130805ebe6898627304"
+    ],
+    "放映素材/零点见.js": [
+      4088667,
+      "c97dac16326602616054a348d5ae0d49ba20b494cf23983d3bd99486215e4bdb"
+    ],
+    "放映素材/驯鹿飞过庄园.js": [
+      4645991,
+      "74b6a6998254e00cf9f1388a747571b2400c0d5a1fc30814db651840505fa7c1"
+    ],
+    "纪念图/写给素未谋面的你·2027.png": [
+      8497481,
+      "d4ce1d3e05c16d237a832467fa889ed187053bd73cae286ca2ac87f5dd83c7d1"
+    ],
+    "纪念图/回忆树.png": [
+      3741194,
+      "09b098a8201fe5de7f93f4ccf5e1557954536f7706c2713710bb4fcd14b60b04"
+    ],
+    "纪念图/平安喜乐.png": [
+      3450701,
+      "db5fa21f13f552192ddd34b8e15c84eaf7da3e9e76ea502a819e9daa5f71845f"
+    ],
+    "纪念图/新年烟花.png": [
+      3147835,
+      "99e5953e1af29abb595f8866718e181c51669b65f239adca19d33170958cc673"
+    ],
+    "纪念图/星灯集市.png": [
+      3571438,
+      "8904632a1ea754b21766d93a0318d7444e9a6b605d9d82b17738a893f2f2bb26"
+    ],
+    "纪念图/最后十秒.png": [
+      3022864,
+      "7090f121b4b0c46a1d75b34343a3d6636fee503953692440bdd6bcf796a2709a"
+    ],
+    "纪念图/极光雪花.png": [
+      3210744,
+      "7c96114f8df25a65a93fce4044f51d325a9eb11edfea9df6131cee5197f29d49"
+    ],
+    "纪念图/湖畔星光.png": [
+      3259062,
+      "30e0e540986b59373a1a9a85f07b194d59c3643c56c6cdac6c24e5c2e840778a"
+    ],
+    "纪念图/灯海里的平安喜乐.png": [
+      3516256,
+      "254e869d0978c4129874cdb05f088202a59c2abfb5d5f0981ef8d5db4de50502"
+    ],
+    "纪念图/送给素未谋面的你.png": [
+      3417703,
+      "6a8c7edb42a481ccc5a11f19ad2d234b02789b6e5e23eb035f01e7859aa54c88"
+    ],
+    "纪念图/金色列车.png": [
+      3272949,
+      "ed53d81d48c05c3e9a50b31f881fa25645653b5d919712d76a9b4a11003f1e05"
+    ],
+    "纪念图/雪中的庄园.png": [
+      3117936,
+      "2324215a5c699f7de11c8212584f306be6143bad00163eb6958dc282239cd5e3"
+    ],
+    "纪念图/雪停以前.png": [
+      2971048,
+      "94f6f0438fe421f8b6a3d87395fcd008bc94cfe661d0e6376524058086251b9f"
+    ],
+    "纪念图/零点见.png": [
+      3066478,
+      "115a595ccdefa15b2e601a9052e7d9bd0e67b87256e98c3558f98d0da92e48bc"
+    ],
+    "纪念图/驯鹿飞过庄园.png": [
+      3484472,
+      "cda5f4afe43cda01439decba5ecb2569288808b57c8c0f9f992332915c87e3d3"
+    ],
+    "送你一场雪·音乐贺卡.html": [
+      1095684,
+      "51e3e4e4c40a90f8475efac54c25b5859f0a52adb3c9544d1083b060e34932f5"
+    ]
+  }
+}

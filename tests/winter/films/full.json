@@ -1,0 +1,145 @@
+{
+  "path": "D:\\Users\\10984\\Documents\\ChatGPT\\New project\\Pawlight\\dist\\圣诞庄园_星夜典藏版.mp4",
+  "size": 607362539,
+  "technical": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "time_base": "1/60000",
+        "start_time": "0.000000",
+        "duration": "182.733333",
+        "bit_rate": "26448987",
+        "nb_frames": "10964"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_time": "0.000000",
+        "duration": "182.740998",
+        "bit_rate": "128000",
+        "nb_frames": "7872"
+      }
+    ]
+  },
+  "text": {
+    "valid": true,
+    "segments": 51,
+    "characters": 629,
+    "whole_letter": true
+  },
+  "sound": {
+    "unchanged_aac": true,
+    "offset_seconds": 0.0,
+    "correlation_12khz": [
+      [
+        5.39,
+        1.0,
+        0
+      ],
+      [
+        44.94,
+        1.0,
+        0
+      ],
+      [
+        89.87,
+        1.0,
+        0
+      ],
+      [
+        134.81,
+        1.0,
+        0
+      ],
+      [
+        161.77,
+        1.0,
+        0
+      ]
+    ],
+    "peak_db": 3.045,
+    "rms_db": -9.916
+  },
+  "visual": {
+    "frames": 10964,
+    "luma_min_mean_max": [
+      43.074,
+      87.114,
+      199.161
+    ],
+    "dark": [],
+    "delta_min_median_max": [
+      0.0199,
+      2.34417,
+      126.88191
+    ],
+    "largest_in_shot": [
+      [
+        2406,
+        18.094
+      ],
+      [
+        2395,
+        18.088
+      ],
+      [
+        2398,
+        18.08
+      ],
+      [
+        2402,
+        18.077
+      ],
+      [
+        2400,
+        18.076
+      ],
+      [
+        2397,
+        18.075
+      ],
+      [
+        2396,
+        18.072
+      ],
+      [
+        2405,
+        18.066
+      ],
+      [
+        2394,
+        18.065
+      ],
+      [
+        2408,
+        18.048
+      ],
+      [
+        2404,
+        18.047
+      ],
+      [
+        2413,
+        18.045
+      ]
+    ],
+    "unchanged_max": 0,
+    "frozen": [],
+    "brightness_jumps": []
+  },
+  "sha256": "dbd3fd5837c3bc56bc6744aa5105e337f2757e1f7563d47111b4c26370dadee5"
+}

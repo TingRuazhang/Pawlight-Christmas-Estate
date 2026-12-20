@@ -1,0 +1,177 @@
+{
+  "samples": [
+    [
+      "cover",
+      76.69,
+      0,
+      "cover-mode",
+      0,
+      0,
+      4
+    ],
+    [
+      "motion00",
+      70.71,
+      20.06,
+      "cinematic-mode cinematic-video-mode",
+      0,
+      0,
+      4
+    ],
+    [
+      "motion01",
+      69.62,
+      3.14,
+      "cinematic-mode cinematic-video-mode",
+      0,
+      0,
+      4
+    ],
+    [
+      "motion02",
+      68.04,
+      21.28,
+      "cinematic-mode cinematic-video-mode",
+      0.7174,
+      0,
+      47
+    ],
+    [
+      "motion03",
+      68.55,
+      31.25,
+      "cinematic-mode cinematic-video-mode",
+      2.9939,
+      0,
+      184
+    ],
+    [
+      "motion04",
+      91.15,
+      60.96,
+      "cinematic-mode cinematic-video-mode",
+      5.1894,
+      0,
+      316
+    ],
+    [
+      "motion05",
+      92.42,
+      58.52,
+      "cinematic-mode cinematic-video-mode",
+      5.3819,
+      0,
+      327
+    ],
+    [
+      "motion06",
+      97.69,
+      38.48,
+      "cinematic-mode cinematic-video-mode",
+      6.494,
+      0,
+      394
+    ],
+    [
+      "motion07",
+      88.4,
+      34.94,
+      "cinematic-mode cinematic-video-mode",
+      7.537,
+      0,
+      456
+    ],
+    [
+      "motion08",
+      87.59,
+      70.07,
+      "cinematic-mode cinematic-video-mode",
+      7.758,
+      0,
+      470
+    ],
+    [
+      "motion09",
+      83.35,
+      46.31,
+      "cinematic-mode cinematic-video-mode",
+      8.4827,
+      0,
+      513
+    ],
+    [
+      "motion10",
+      44.35,
+      63.04,
+      "cinematic-mode cinematic-video-mode",
+      10.9032,
+      0,
+      659
+    ],
+    [
+      "motion11",
+      47.6,
+      36.06,
+      "cinematic-mode cinematic-video-mode",
+      12.5354,
+      0,
+      756
+    ],
+    [
+      "motion12",
+      50.57,
+      7.01,
+      "cinematic-mode cinematic-video-mode",
+      13.8672,
+      0,
+      836
+    ],
+    [
+      "motion13",
+      51.31,
+      4.1,
+      "hall-mode",
+      14,
+      0,
+      840
+    ],
+    [
+      "motion14",
+      51.57,
+      0.54,
+      "hall-mode",
+      14,
+      0,
+      840
+    ],
+    [
+      "teddy",
+      75.55,
+      54.53,
+      "hall-mode bear-present modal-open",
+      14,
+      0,
+      840
+    ],
+    [
+      "rest",
+      52.61,
+      54.11,
+      "hall-mode bear-present",
+      14,
+      0,
+      840
+    ],
+    [
+      "replay",
+      76.26,
+      57.75,
+      "cover-mode",
+      0,
+      0,
+      844
+    ]
+  ],
+  "errors": [],
+  "blocked": []
+}

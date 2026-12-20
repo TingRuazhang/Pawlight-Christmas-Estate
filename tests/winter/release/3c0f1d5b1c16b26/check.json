@@ -1,0 +1,14 @@
+{
+  "zip": "圣诞庄园·离线互动版.zip",
+  "sha256": "3c0f1d5b1c16b26b22aa215c4603fce59c2cd8746e271aba37fa421963d4f529",
+  "bytes": 1216373294,
+  "files": 195,
+  "entry": "file:///D:/Users/10984/Documents/ChatGPT/New%20project/Pawlight/tests/winter/release/3c0f1d5b1c16b26/%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD%C2%B7%E7%A6%BB%E7%BA%BF%E4%BA%92%E5%8A%A8%E7%89%88/%E6%89%93%E5%BC%80%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD.html",
+  "media": {
+    "count": 22,
+    "frames_per_format": 8032,
+    "decoded_tracks": 44,
+    "reference_frames_per_track": 5,
+    "comparison": "Five frames against original render, all frames decoded"
+  }
+}

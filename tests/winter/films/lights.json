@@ -1,0 +1,145 @@
+{
+  "path": "D:\\Users\\10984\\Documents\\ChatGPT\\New project\\Pawlight\\dist\\圣诞庄园_为你亮灯.mp4",
+  "size": 91852592,
+  "technical": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "time_base": "1/60000",
+        "start_time": "0.000000",
+        "duration": "33.666667",
+        "bit_rate": "21572101",
+        "nb_frames": "2020"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_time": "0.000000",
+        "duration": "33.666667",
+        "bit_rate": "242657",
+        "nb_frames": "1451"
+      }
+    ]
+  },
+  "text": {
+    "valid": true,
+    "segments": 11,
+    "characters": 133,
+    "whole_letter": false
+  },
+  "sound": {
+    "unchanged_aac": false,
+    "offset_seconds": 149.066667,
+    "correlation_12khz": [
+      [
+        0.92,
+        0.99993,
+        0
+      ],
+      [
+        7.67,
+        0.99994,
+        0
+      ],
+      [
+        15.33,
+        0.99999,
+        0
+      ],
+      [
+        23.0,
+        0.99996,
+        0
+      ],
+      [
+        27.6,
+        0.99986,
+        0
+      ]
+    ],
+    "peak_db": 0.143,
+    "rms_db": -15.049
+  },
+  "visual": {
+    "frames": 2020,
+    "luma_min_mean_max": [
+      48.183,
+      72.488,
+      109.931
+    ],
+    "dark": [],
+    "delta_min_median_max": [
+      0.15217,
+      0.73492,
+      64.30065
+    ],
+    "largest_in_shot": [
+      [
+        464,
+        6.871
+      ],
+      [
+        491,
+        6.862
+      ],
+      [
+        791,
+        6.855
+      ],
+      [
+        1500,
+        6.464
+      ],
+      [
+        1391,
+        6.315
+      ],
+      [
+        1473,
+        6.167
+      ],
+      [
+        1364,
+        5.967
+      ],
+      [
+        1555,
+        5.914
+      ],
+      [
+        519,
+        5.879
+      ],
+      [
+        1446,
+        5.82
+      ],
+      [
+        1282,
+        5.809
+      ],
+      [
+        437,
+        5.787
+      ]
+    ],
+    "unchanged_max": 0,
+    "frozen": [],
+    "brightness_jumps": []
+  },
+  "sha256": "63d997fc94071d68e1978813098058f5ffbe49bef8dfd12c21203ddb3e181b4b"
+}

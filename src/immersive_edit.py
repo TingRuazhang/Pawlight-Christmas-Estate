@@ -71,17 +71,10 @@ def run_video(which: str, rows, work: Path):
         chain = (f"[0:v]trim=start={row['source_start']:.6f}:end={row['source_end']:.6f},"
                  f"setpts=(PTS-STARTPTS)*{row['factor']:.8f}")
         if row.get("hold", 0):
-            # A literal cloned frame reads as a playback freeze.  Keep the
-            # requested hold time for gifts, album pages, and the letter, but
-            # add a very slow, shallow camera drift so every hold remains
-            # visibly alive.  The 2% overscan keeps the crop edge-free.
-            chain += (
-                f",tpad=stop_mode=clone:stop_duration={row['hold']:.3f}"
-                ",scale=2048:1152:flags=lanczos"
-                ",crop=1920:1080:"
-                "x='(in_w-out_w)/2+(in_w-out_w)*0.28*sin(n/150)':"
-                "y='(in_h-out_h)/2+(in_h-out_h)*0.20*cos(n/180)',setsar=1"
-            )
+            # Keep the proven, decoder-friendly hold construction.  The
+            # source shots themselves carry the motion and the hold is only
+            # used to keep each gift, photo page, and letter readable.
+            chain += f",tpad=stop_mode=clone:stop_duration={row['hold']:.3f}"
         filters.append(chain + f"[{label}]")
         labels.append(f"[{label}]")
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[vout]")

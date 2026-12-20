@@ -1,0 +1,96 @@
+{
+  "zip": "圣诞庄园·离线互动版.zip",
+  "sha256": "48ba4d6ff8faea10d6377a008d890be7d6f0d12485b005268c28fd4fd6efb3e9",
+  "bytes": 1216370614,
+  "files": 195,
+  "entry": "file:///D:/Users/10984/Documents/ChatGPT/New%20project/Pawlight/tests/winter/release/48ba4d6ff8faea1/%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD%C2%B7%E7%A6%BB%E7%BA%BF%E4%BA%92%E5%8A%A8%E7%89%88/%E6%89%93%E5%BC%80%E5%9C%A3%E8%AF%9E%E5%BA%84%E5%9B%AD.html",
+  "media": {
+    "count": 22,
+    "frames_per_format": 8032,
+    "decoded_tracks": 44,
+    "reference_frames_per_track": 5,
+    "comparison": "Five frames against original render, all frames decoded"
+  },
+  "browser": {
+    "full": {
+      "exit_code": 0,
+      "elapsed": 33.06
+    },
+    "arrival": {
+      "exit_code": 0,
+      "elapsed": 23.38
+    },
+    "compatibility": {
+      "exit_code": 0,
+      "elapsed": 57.5
+    },
+    "edge": {
+      "exit_code": 0,
+      "elapsed": 15.48
+    },
+    "night": {
+      "exit_code": 0,
+      "elapsed": 43.94
+    },
+    "fair": {
+      "exit_code": 0,
+      "elapsed": 29.45
+    },
+    "palace": {
+      "exit_code": 0,
+      "elapsed": 61.29
+    },
+    "memories": {
+      "exit_code": 0,
+      "elapsed": 13.49
+    },
+    "hangers": {
+      "exit_code": 0,
+      "elapsed": 23.66
+    },
+    "album": {
+      "exit_code": 0,
+      "elapsed": 7.55
+    },
+    "book": {
+      "exit_code": 0,
+      "elapsed": 28.75
+    },
+    "post": {
+      "exit_code": 0,
+      "elapsed": 13.98
+    },
+    "fireworks": {
+      "exit_code": 0,
+      "elapsed": 22.95
+    },
+    "quiet": {
+      "exit_code": 0,
+      "elapsed": 23.22
+    },
+    "globe": {
+      "exit_code": 0,
+      "elapsed": 34.41
+    },
+    "gift": {
+      "exit_code": 0,
+      "elapsed": 27.39
+    },
+    "tree": {
+      "exit_code": 0,
+      "elapsed": 8.13
+    },
+    "clock": {
+      "exit_code": 0,
+      "elapsed": 24.46
+    },
+    "window": {
+      "exit_code": 0,
+      "elapsed": 24.91
+    },
+    "playback": {
+      "exit_code": 0,
+      "elapsed": 78.24
+    }
+  }
+}

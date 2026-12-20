@@ -1,0 +1,1894 @@
+{
+  "arrival.mp4": {
+    "frames": 840,
+    "mean_luma": [
+      45.32,
+      113.13
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      263,
+      12.62
+    ],
+    "jumps": [],
+    "mean_movement": 4.8256,
+    "end_start_diff": 59.301,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.98,
+        1.52
+      ],
+      [
+        210,
+        34.29,
+        1.51
+      ],
+      [
+        420,
+        36.09,
+        1.49
+      ],
+      [
+        630,
+        33.46,
+        1.42
+      ],
+      [
+        839,
+        33.02,
+        1.44
+      ]
+    ]
+  },
+  "arrival.webm": {
+    "frames": 840,
+    "mean_luma": [
+      45.21,
+      113.01
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      263,
+      12.637
+    ],
+    "jumps": [],
+    "mean_movement": 4.8681,
+    "end_start_diff": 59.308,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.06,
+        1.51
+      ],
+      [
+        210,
+        34.24,
+        1.5
+      ],
+      [
+        420,
+        36.19,
+        1.51
+      ],
+      [
+        630,
+        33.48,
+        1.42
+      ],
+      [
+        839,
+        32.99,
+        1.45
+      ]
+    ]
+  },
+  "roll0.mp4": {
+    "frames": 90,
+    "mean_luma": [
+      166.02,
+      170.72
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      64,
+      1.011
+    ],
+    "jumps": [],
+    "mean_movement": 0.609,
+    "end_start_diff": 16.129,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        38.98,
+        1.48
+      ],
+      [
+        22,
+        38.82,
+        1.46
+      ],
+      [
+        45,
+        38.78,
+        1.38
+      ],
+      [
+        67,
+        39.09,
+        1.34
+      ],
+      [
+        89,
+        39.13,
+        1.42
+      ]
+    ]
+  },
+  "roll0.webm": {
+    "frames": 90,
+    "mean_luma": [
+      165.97,
+      170.64
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      64,
+      1.084
+    ],
+    "jumps": [],
+    "mean_movement": 0.6191,
+    "end_start_diff": 16.125,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        39.06,
+        1.48
+      ],
+      [
+        22,
+        38.78,
+        1.51
+      ],
+      [
+        45,
+        38.63,
+        1.5
+      ],
+      [
+        67,
+        38.89,
+        1.47
+      ],
+      [
+        89,
+        39.08,
+        1.45
+      ]
+    ]
+  },
+  "roll1.mp4": {
+    "frames": 84,
+    "mean_luma": [
+      146.2,
+      154.12
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      34,
+      1.299
+    ],
+    "jumps": [],
+    "mean_movement": 0.6319,
+    "end_start_diff": 8.477,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        38.1,
+        1.56
+      ],
+      [
+        21,
+        38.12,
+        1.51
+      ],
+      [
+        42,
+        38.16,
+        1.51
+      ],
+      [
+        63,
+        38.3,
+        1.55
+      ],
+      [
+        83,
+        38.13,
+        1.52
+      ]
+    ]
+  },
+  "roll1.webm": {
+    "frames": 84,
+    "mean_luma": [
+      146.16,
+      154.02
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      40,
+      1.305
+    ],
+    "jumps": [],
+    "mean_movement": 0.6472,
+    "end_start_diff": 8.325,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        38.13,
+        1.55
+      ],
+      [
+        21,
+        38.07,
+        1.55
+      ],
+      [
+        42,
+        38.1,
+        1.56
+      ],
+      [
+        63,
+        38.2,
+        1.57
+      ],
+      [
+        83,
+        38.09,
+        1.57
+      ]
+    ]
+  },
+  "hearth.mp4": {
+    "frames": 210,
+    "mean_luma": [
+      62.3,
+      66.34
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      3.185
+    ],
+    "jumps": [],
+    "mean_movement": 1.7228,
+    "end_start_diff": 2.698,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.75,
+        1.24
+      ],
+      [
+        52,
+        34.27,
+        1.37
+      ],
+      [
+        105,
+        34.26,
+        1.4
+      ],
+      [
+        157,
+        34.39,
+        1.39
+      ],
+      [
+        209,
+        34.16,
+        1.26
+      ]
+    ]
+  },
+  "hearth.webm": {
+    "frames": 210,
+    "mean_luma": [
+      62.19,
+      66.14
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      3.153
+    ],
+    "jumps": [],
+    "mean_movement": 1.7747,
+    "end_start_diff": 2.528,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.18,
+        1.16
+      ],
+      [
+        52,
+        34.73,
+        1.23
+      ],
+      [
+        105,
+        34.51,
+        1.27
+      ],
+      [
+        157,
+        34.59,
+        1.21
+      ],
+      [
+        209,
+        34.47,
+        1.32
+      ]
+    ]
+  },
+  "fireworks.mp4": {
+    "frames": 240,
+    "mean_luma": [
+      56.71,
+      61.11
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      91,
+      2.166
+    ],
+    "jumps": [],
+    "mean_movement": 1.2198,
+    "end_start_diff": 1.555,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.68,
+        1.53
+      ],
+      [
+        60,
+        35.5,
+        1.46
+      ],
+      [
+        120,
+        35.58,
+        1.53
+      ],
+      [
+        180,
+        35.32,
+        1.55
+      ],
+      [
+        239,
+        35.45,
+        1.46
+      ]
+    ]
+  },
+  "fireworks.webm": {
+    "frames": 240,
+    "mean_luma": [
+      56.53,
+      61.01
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      91,
+      2.164
+    ],
+    "jumps": [],
+    "mean_movement": 1.2398,
+    "end_start_diff": 1.464,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.76,
+        1.51
+      ],
+      [
+        60,
+        35.57,
+        1.51
+      ],
+      [
+        120,
+        35.61,
+        1.5
+      ],
+      [
+        180,
+        35.35,
+        1.53
+      ],
+      [
+        239,
+        35.57,
+        1.43
+      ]
+    ]
+  },
+  "gift0.mp4": {
+    "frames": 210,
+    "mean_luma": [
+      64.88,
+      80.22
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.707
+    ],
+    "jumps": [],
+    "mean_movement": 4.9915,
+    "end_start_diff": 56.884,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.57,
+        1.48
+      ],
+      [
+        52,
+        35.46,
+        1.45
+      ],
+      [
+        105,
+        34.8,
+        1.46
+      ],
+      [
+        157,
+        34.71,
+        1.45
+      ],
+      [
+        209,
+        34.96,
+        1.48
+      ]
+    ]
+  },
+  "gift0.webm": {
+    "frames": 210,
+    "mean_luma": [
+      64.76,
+      80.13
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.706
+    ],
+    "jumps": [],
+    "mean_movement": 5.0189,
+    "end_start_diff": 56.883,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.63,
+        1.47
+      ],
+      [
+        52,
+        35.45,
+        1.44
+      ],
+      [
+        105,
+        34.85,
+        1.5
+      ],
+      [
+        157,
+        34.73,
+        1.49
+      ],
+      [
+        209,
+        35.02,
+        1.5
+      ]
+    ]
+  },
+  "gift1.mp4": {
+    "frames": 210,
+    "mean_luma": [
+      65.93,
+      76.62
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.711
+    ],
+    "jumps": [],
+    "mean_movement": 4.9237,
+    "end_start_diff": 55.165,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.57,
+        1.48
+      ],
+      [
+        52,
+        35.45,
+        1.48
+      ],
+      [
+        105,
+        34.54,
+        1.48
+      ],
+      [
+        157,
+        34.5,
+        1.45
+      ],
+      [
+        209,
+        34.79,
+        1.49
+      ]
+    ]
+  },
+  "gift1.webm": {
+    "frames": 210,
+    "mean_luma": [
+      65.84,
+      76.47
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.706
+    ],
+    "jumps": [],
+    "mean_movement": 4.9437,
+    "end_start_diff": 55.163,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.63,
+        1.47
+      ],
+      [
+        52,
+        35.44,
+        1.47
+      ],
+      [
+        105,
+        34.59,
+        1.5
+      ],
+      [
+        157,
+        34.53,
+        1.49
+      ],
+      [
+        209,
+        34.85,
+        1.5
+      ]
+    ]
+  },
+  "gift2.mp4": {
+    "frames": 210,
+    "mean_luma": [
+      65.92,
+      78.33
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.707
+    ],
+    "jumps": [],
+    "mean_movement": 5.1175,
+    "end_start_diff": 55.357,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.57,
+        1.47
+      ],
+      [
+        52,
+        35.45,
+        1.48
+      ],
+      [
+        105,
+        34.73,
+        1.47
+      ],
+      [
+        157,
+        34.76,
+        1.47
+      ],
+      [
+        209,
+        34.82,
+        1.5
+      ]
+    ]
+  },
+  "gift2.webm": {
+    "frames": 210,
+    "mean_luma": [
+      65.83,
+      78.12
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.698
+    ],
+    "jumps": [],
+    "mean_movement": 5.1371,
+    "end_start_diff": 55.359,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.63,
+        1.47
+      ],
+      [
+        52,
+        35.43,
+        1.47
+      ],
+      [
+        105,
+        34.78,
+        1.5
+      ],
+      [
+        157,
+        34.79,
+        1.5
+      ],
+      [
+        209,
+        34.89,
+        1.51
+      ]
+    ]
+  },
+  "gift3.mp4": {
+    "frames": 270,
+    "mean_luma": [
+      65.89,
+      78.2
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.69
+    ],
+    "jumps": [],
+    "mean_movement": 4.8679,
+    "end_start_diff": 55.852,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.57,
+        1.49
+      ],
+      [
+        67,
+        35.2,
+        1.46
+      ],
+      [
+        135,
+        34.33,
+        1.45
+      ],
+      [
+        202,
+        34.47,
+        1.45
+      ],
+      [
+        269,
+        34.55,
+        1.48
+      ]
+    ]
+  },
+  "gift3.webm": {
+    "frames": 270,
+    "mean_luma": [
+      65.79,
+      78.02
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.693
+    ],
+    "jumps": [],
+    "mean_movement": 4.8896,
+    "end_start_diff": 55.873,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.63,
+        1.47
+      ],
+      [
+        67,
+        35.24,
+        1.49
+      ],
+      [
+        135,
+        34.38,
+        1.5
+      ],
+      [
+        202,
+        34.49,
+        1.51
+      ],
+      [
+        269,
+        34.58,
+        1.49
+      ]
+    ]
+  },
+  "gift4.mp4": {
+    "frames": 270,
+    "mean_luma": [
+      65.93,
+      95.65
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.703
+    ],
+    "jumps": [],
+    "mean_movement": 3.9635,
+    "end_start_diff": 65.018,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.57,
+        1.48
+      ],
+      [
+        67,
+        35.21,
+        1.47
+      ],
+      [
+        135,
+        34.91,
+        1.47
+      ],
+      [
+        202,
+        35.23,
+        1.46
+      ],
+      [
+        269,
+        35.52,
+        1.49
+      ]
+    ]
+  },
+  "gift4.webm": {
+    "frames": 270,
+    "mean_luma": [
+      65.84,
+      95.6
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      45,
+      11.704
+    ],
+    "jumps": [],
+    "mean_movement": 3.9727,
+    "end_start_diff": 64.996,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.63,
+        1.47
+      ],
+      [
+        67,
+        35.25,
+        1.49
+      ],
+      [
+        135,
+        34.94,
+        1.5
+      ],
+      [
+        202,
+        35.21,
+        1.53
+      ],
+      [
+        269,
+        35.5,
+        1.52
+      ]
+    ]
+  },
+  "station.mp4": {
+    "frames": 720,
+    "mean_luma": [
+      95.2,
+      103.79
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      7.875
+    ],
+    "jumps": [],
+    "mean_movement": 2.5119,
+    "end_start_diff": 0.758,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.35,
+        1.38
+      ],
+      [
+        180,
+        32.99,
+        1.34
+      ],
+      [
+        360,
+        33.73,
+        1.37
+      ],
+      [
+        540,
+        33.24,
+        1.35
+      ],
+      [
+        719,
+        32.28,
+        1.31
+      ]
+    ]
+  },
+  "station.webm": {
+    "frames": 720,
+    "mean_luma": [
+      95.06,
+      103.71
+    ],
+    "dark": [],
+    "frames_held": 1,
+    "largest_motion": [
+      120,
+      7.827
+    ],
+    "jumps": [],
+    "mean_movement": 2.5353,
+    "end_start_diff": 0.677,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.4,
+        1.37
+      ],
+      [
+        180,
+        33.1,
+        1.38
+      ],
+      [
+        360,
+        33.73,
+        1.37
+      ],
+      [
+        540,
+        33.29,
+        1.4
+      ],
+      [
+        719,
+        32.31,
+        1.35
+      ]
+    ]
+  },
+  "lake.mp4": {
+    "frames": 480,
+    "mean_luma": [
+      73.71,
+      74.2
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      0.592
+    ],
+    "jumps": [],
+    "mean_movement": 0.2051,
+    "end_start_diff": 0.608,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        36.14,
+        1.53
+      ],
+      [
+        120,
+        36.17,
+        1.54
+      ],
+      [
+        240,
+        36.18,
+        1.53
+      ],
+      [
+        360,
+        36.17,
+        1.53
+      ],
+      [
+        479,
+        36.03,
+        1.52
+      ]
+    ]
+  },
+  "lake.webm": {
+    "frames": 480,
+    "mean_luma": [
+      73.72,
+      74.1
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      240,
+      0.577
+    ],
+    "jumps": [],
+    "mean_movement": 0.2147,
+    "end_start_diff": 0.569,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        36.18,
+        1.53
+      ],
+      [
+        120,
+        36.18,
+        1.54
+      ],
+      [
+        240,
+        36.19,
+        1.53
+      ],
+      [
+        360,
+        36.18,
+        1.53
+      ],
+      [
+        479,
+        36.05,
+        1.53
+      ]
+    ]
+  },
+  "fair.mp4": {
+    "frames": 480,
+    "mean_luma": [
+      89.29,
+      89.51
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      0.771
+    ],
+    "jumps": [],
+    "mean_movement": 0.3852,
+    "end_start_diff": 0.908,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.37,
+        1.5
+      ],
+      [
+        120,
+        34.46,
+        1.5
+      ],
+      [
+        240,
+        34.42,
+        1.51
+      ],
+      [
+        360,
+        34.47,
+        1.51
+      ],
+      [
+        479,
+        34.32,
+        1.49
+      ]
+    ]
+  },
+  "fair.webm": {
+    "frames": 480,
+    "mean_luma": [
+      89.27,
+      89.42
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      360,
+      0.701
+    ],
+    "jumps": [],
+    "mean_movement": 0.4125,
+    "end_start_diff": 0.818,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.41,
+        1.49
+      ],
+      [
+        120,
+        34.47,
+        1.5
+      ],
+      [
+        240,
+        34.43,
+        1.5
+      ],
+      [
+        360,
+        34.48,
+        1.5
+      ],
+      [
+        479,
+        34.35,
+        1.5
+      ]
+    ]
+  },
+  "flight.mp4": {
+    "frames": 352,
+    "mean_luma": [
+      84.87,
+      93.83
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      3.605
+    ],
+    "jumps": [],
+    "mean_movement": 2.7938,
+    "end_start_diff": 47.493,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.37,
+        1.57
+      ],
+      [
+        88,
+        34.13,
+        1.47
+      ],
+      [
+        176,
+        34.13,
+        1.48
+      ],
+      [
+        264,
+        34.09,
+        1.51
+      ],
+      [
+        351,
+        33.89,
+        1.44
+      ]
+    ]
+  },
+  "flight.webm": {
+    "frames": 352,
+    "mean_luma": [
+      84.89,
+      93.52
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      140,
+      3.631
+    ],
+    "jumps": [],
+    "mean_movement": 2.85,
+    "end_start_diff": 47.436,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        34.44,
+        1.53
+      ],
+      [
+        88,
+        34.14,
+        1.53
+      ],
+      [
+        176,
+        34.14,
+        1.53
+      ],
+      [
+        264,
+        34.1,
+        1.55
+      ],
+      [
+        351,
+        33.98,
+        1.55
+      ]
+    ]
+  },
+  "pavilion.mp4": {
+    "frames": 185,
+    "mean_luma": [
+      99.31,
+      109.53
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      6.998
+    ],
+    "jumps": [],
+    "mean_movement": 5.604,
+    "end_start_diff": 49.1,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        33.45,
+        1.52
+      ],
+      [
+        46,
+        33.69,
+        1.5
+      ],
+      [
+        92,
+        33.99,
+        1.51
+      ],
+      [
+        138,
+        33.92,
+        1.5
+      ],
+      [
+        184,
+        34.13,
+        1.52
+      ]
+    ]
+  },
+  "pavilion.webm": {
+    "frames": 185,
+    "mean_luma": [
+      99.26,
+      109.47
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      7.009
+    ],
+    "jumps": [],
+    "mean_movement": 5.6098,
+    "end_start_diff": 49.094,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        33.51,
+        1.49
+      ],
+      [
+        46,
+        33.68,
+        1.5
+      ],
+      [
+        92,
+        33.96,
+        1.51
+      ],
+      [
+        138,
+        33.92,
+        1.49
+      ],
+      [
+        184,
+        34.28,
+        1.5
+      ]
+    ]
+  },
+  "wheel.mp4": {
+    "frames": 160,
+    "mean_luma": [
+      97.2,
+      124.47
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      88,
+      10.379
+    ],
+    "jumps": [],
+    "mean_movement": 8.5877,
+    "end_start_diff": 69.385,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.24,
+        1.54
+      ],
+      [
+        40,
+        31.95,
+        1.47
+      ],
+      [
+        80,
+        31.53,
+        1.48
+      ],
+      [
+        120,
+        31.25,
+        1.51
+      ],
+      [
+        159,
+        30.81,
+        1.45
+      ]
+    ]
+  },
+  "wheel.webm": {
+    "frames": 160,
+    "mean_luma": [
+      97.2,
+      124.24
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      88,
+      10.442
+    ],
+    "jumps": [],
+    "mean_movement": 8.6353,
+    "end_start_diff": 69.345,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.3,
+        1.51
+      ],
+      [
+        40,
+        31.99,
+        1.51
+      ],
+      [
+        80,
+        31.57,
+        1.51
+      ],
+      [
+        120,
+        31.27,
+        1.49
+      ],
+      [
+        159,
+        30.9,
+        1.48
+      ]
+    ]
+  },
+  "skate.mp4": {
+    "frames": 214,
+    "mean_luma": [
+      101.64,
+      109.5
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      4.366
+    ],
+    "jumps": [],
+    "mean_movement": 3.6444,
+    "end_start_diff": 54.671,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        33.19,
+        1.55
+      ],
+      [
+        53,
+        33.05,
+        1.44
+      ],
+      [
+        107,
+        32.63,
+        1.46
+      ],
+      [
+        160,
+        32.65,
+        1.5
+      ],
+      [
+        213,
+        32.31,
+        1.47
+      ]
+    ]
+  },
+  "skate.webm": {
+    "frames": 214,
+    "mean_luma": [
+      101.62,
+      109.27
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      120,
+      4.365
+    ],
+    "jumps": [],
+    "mean_movement": 3.6996,
+    "end_start_diff": 54.628,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        33.26,
+        1.52
+      ],
+      [
+        53,
+        33.1,
+        1.52
+      ],
+      [
+        107,
+        32.67,
+        1.53
+      ],
+      [
+        160,
+        32.67,
+        1.54
+      ],
+      [
+        213,
+        32.4,
+        1.53
+      ]
+    ]
+  },
+  "album.mp4": {
+    "frames": 1091,
+    "mean_luma": [
+      120.53,
+      137.47
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      270,
+      7.413
+    ],
+    "jumps": [],
+    "mean_movement": 0.9372,
+    "end_start_diff": 28.66,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        37.19,
+        1.46
+      ],
+      [
+        272,
+        36.78,
+        1.42
+      ],
+      [
+        545,
+        37.01,
+        1.39
+      ],
+      [
+        818,
+        37.31,
+        1.43
+      ],
+      [
+        1090,
+        37.6,
+        1.39
+      ]
+    ]
+  },
+  "album.webm": {
+    "frames": 1091,
+    "mean_luma": [
+      120.48,
+      137.24
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      270,
+      7.529
+    ],
+    "jumps": [],
+    "mean_movement": 0.9159,
+    "end_start_diff": 28.68,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        37.26,
+        1.46
+      ],
+      [
+        272,
+        36.81,
+        1.44
+      ],
+      [
+        545,
+        36.94,
+        1.44
+      ],
+      [
+        818,
+        37.21,
+        1.44
+      ],
+      [
+        1090,
+        37.66,
+        1.46
+      ]
+    ]
+  },
+  "orb.mp4": {
+    "frames": 687,
+    "mean_luma": [
+      58.52,
+      78.69
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      156,
+      6.455
+    ],
+    "jumps": [],
+    "mean_movement": 3.4468,
+    "end_start_diff": 57.965,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.49,
+        1.5
+      ],
+      [
+        171,
+        36.86,
+        1.41
+      ],
+      [
+        343,
+        37.26,
+        1.36
+      ],
+      [
+        515,
+        37.16,
+        1.37
+      ],
+      [
+        686,
+        37.27,
+        1.41
+      ]
+    ]
+  },
+  "orb.webm": {
+    "frames": 687,
+    "mean_luma": [
+      58.43,
+      78.54
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      156,
+      6.488
+    ],
+    "jumps": [],
+    "mean_movement": 3.4924,
+    "end_start_diff": 57.974,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        35.61,
+        1.47
+      ],
+      [
+        171,
+        36.95,
+        1.46
+      ],
+      [
+        343,
+        37.34,
+        1.44
+      ],
+      [
+        515,
+        37.21,
+        1.44
+      ],
+      [
+        686,
+        37.41,
+        1.47
+      ]
+    ]
+  },
+  "opening.mp4": {
+    "frames": 199,
+    "mean_luma": [
+      145.91,
+      180.35
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      148,
+      6.424
+    ],
+    "jumps": [],
+    "mean_movement": 5.2124,
+    "end_start_diff": 61.628,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        40.56,
+        1.25
+      ],
+      [
+        49,
+        40.93,
+        1.24
+      ],
+      [
+        99,
+        41.15,
+        1.13
+      ],
+      [
+        149,
+        39.44,
+        1.2
+      ],
+      [
+        198,
+        38.4,
+        1.3
+      ]
+    ]
+  },
+  "opening.webm": {
+    "frames": 199,
+    "mean_luma": [
+      145.78,
+      180.13
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      148,
+      6.393
+    ],
+    "jumps": [],
+    "mean_movement": 5.1804,
+    "end_start_diff": 61.635,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        40.63,
+        1.25
+      ],
+      [
+        49,
+        40.69,
+        1.29
+      ],
+      [
+        99,
+        40.94,
+        1.28
+      ],
+      [
+        149,
+        39.33,
+        1.32
+      ],
+      [
+        198,
+        38.38,
+        1.37
+      ]
+    ]
+  },
+  "signed.mp4": {
+    "frames": 230,
+    "mean_luma": [
+      186.24,
+      190.85
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      144,
+      4.098
+    ],
+    "jumps": [],
+    "mean_movement": 2.9645,
+    "end_start_diff": 25.478,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        39.89,
+        1.35
+      ],
+      [
+        57,
+        39.31,
+        1.23
+      ],
+      [
+        115,
+        37.96,
+        1.22
+      ],
+      [
+        172,
+        37.18,
+        1.35
+      ],
+      [
+        229,
+        37.26,
+        1.33
+      ]
+    ]
+  },
+  "signed.webm": {
+    "frames": 230,
+    "mean_luma": [
+      186.16,
+      190.7
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      142,
+      4.018
+    ],
+    "jumps": [],
+    "mean_movement": 2.8845,
+    "end_start_diff": 25.536,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        39.93,
+        1.34
+      ],
+      [
+        57,
+        39.24,
+        1.32
+      ],
+      [
+        115,
+        37.88,
+        1.32
+      ],
+      [
+        172,
+        37.11,
+        1.39
+      ],
+      [
+        229,
+        37.23,
+        1.41
+      ]
+    ]
+  },
+  "chimes.mp4": {
+    "frames": 600,
+    "mean_luma": [
+      77.9,
+      86.73
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      122,
+      3.862
+    ],
+    "jumps": [],
+    "mean_movement": 1.5747,
+    "end_start_diff": 49.036,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.37,
+        1.51
+      ],
+      [
+        150,
+        32.0,
+        1.41
+      ],
+      [
+        300,
+        31.78,
+        1.44
+      ],
+      [
+        450,
+        31.87,
+        1.37
+      ],
+      [
+        599,
+        31.62,
+        1.42
+      ]
+    ]
+  },
+  "chimes.webm": {
+    "frames": 600,
+    "mean_luma": [
+      77.73,
+      86.51
+    ],
+    "dark": [],
+    "frames_held": 0,
+    "largest_motion": [
+      122,
+      3.909
+    ],
+    "jumps": [],
+    "mean_movement": 1.6013,
+    "end_start_diff": 49.058,
+    "sample_frame_psnr_bias": [
+      [
+        0,
+        32.4,
+        1.5
+      ],
+      [
+        150,
+        32.05,
+        1.49
+      ],
+      [
+        300,
+        31.79,
+        1.49
+      ],
+      [
+        450,
+        31.91,
+        1.47
+      ],
+      [
+        599,
+        31.64,
+        1.48
+      ]
+    ]
+  }
+}
