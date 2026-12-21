@@ -21,6 +21,7 @@ from winter_score import P, D, FPS, full, short, TITLES
 VOICE_DIR = P / "audio" / "voiceover_segments"
 SR = 44_100
 INCLUDE_NARRATION = False
+GIFT_TRANSITION = 0.18
 
 
 def segments(which: str):
@@ -64,6 +65,10 @@ def map_time(rows, source_seconds: float) -> float:
 
 def run_video(which: str, rows, work: Path):
     source = D / f"{TITLES[which]}.mp4"
+    target_duration = sum(
+        (row['source_end'] - row['source_start']) * row['factor'] + row.get('hold', 0.0)
+        for row in rows
+    )
     filters = []
     labels = []
     for i, row in enumerate(rows):
@@ -80,8 +85,40 @@ def run_video(which: str, rows, work: Path):
     # Finish at 30 fps with a closed GOP. The 60 Hz render is useful for
     # grading and motion, but a 30 Hz delivery is much more reliable on
     # mobile and web decoders at high-detail shot changes.
-    filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[v60]")
-    filters.append("[v60]fps=30[vout]")
+    # Dissolve only the gift-to-next-shot boundaries. A short overlap keeps
+    # the reveal from snapping from a held frame into a new composition.
+    joined = []
+    i = 0
+    transitions = 0
+    while i < len(rows):
+        row = rows[i]
+        smooth_boundary = (
+            row['name'].startswith('gift') or
+            (row['name'] == 'album' and i + 1 < len(rows) and rows[i + 1]['name'] == 'album')
+        )
+        if smooth_boundary and i + 1 < len(rows):
+            previous_duration = (row['source_end'] - row['source_start']) * row['factor'] + row.get('hold', 0.0)
+            filters.append(
+                f"[v{i}][v{i+1}]xfade=transition=fade:duration={GIFT_TRANSITION:.3f}:"
+                f"offset={previous_duration-GIFT_TRANSITION:.3f}[gift{i}]"
+            )
+            joined.append(f"[gift{i}]")
+            transitions += 1
+            i += 2
+        else:
+            joined.append(f"[v{i}]")
+            i += 1
+    filters.append("".join(joined) + f"concat=n={len(joined)}:v=1:a=0[v60]")
+    # Restore the original programmed duration after each dissolve overlap.
+    if transitions:
+        filters.append(f"[v60]tpad=stop_mode=clone:stop_duration={transitions*GIFT_TRANSITION:.3f}[vhold]")
+        filters.append(
+            f"[vhold]fps=30,trim=duration={target_duration:.6f},setpts=PTS-STARTPTS[vout]"
+        )
+    else:
+        filters.append(
+            f"[v60]fps=30,trim=duration={target_duration:.6f},setpts=PTS-STARTPTS[vout]"
+        )
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(source),
            "-filter_complex", ";".join(filters), "-map", "[vout]",
            "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
@@ -130,7 +167,7 @@ def main():
         mix_audio(duration, audio)
         cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(work), "-i", str(audio),
                "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "copy",
-               "-movflags", "+faststart", str(out)]
+               "-t", f"{duration:.3f}", "-movflags", "+faststart", str(out)]
         sp.run(cmd, check=True)
         print(which, round(duration, 2), out, flush=True)
 
